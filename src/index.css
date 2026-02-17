@@ -1,0 +1,136 @@
+/* ---------- Base ---------- */
+
+:root {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    line-height: 1.45;
+    color: #111827;
+    background: #f6f7fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+}
+
+p {
+    margin: 0 0 10px;
+}
+
+h2 {
+    margin: 0 0 12px;
+    font-size: 18px;
+}
+
+/* ---------- Step UI ---------- */
+
+.stepStack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.stepCard {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.stepTitle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ---------- Buttons ---------- */
+
+button {
+    appearance: none;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: inherit;
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.06s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+}
+
+button:hover {
+    border-color: #9ca3af;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+button.isActive {
+    border-width: 2px;
+    border-color: #111827;
+    background: #f3f4f6;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* button groups in existing components */
+.typeSubjectButton,
+.person,
+.number,
+.gender,
+.button_group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.person p,
+.number p,
+.gender p {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* ---------- react-select tweaks ---------- */
+
+/* makes Select blocks visually match the cards */
+.stepCard .css-13cymwt-control,
+.stepCard .css-t3ipsp-control {
+    border-radius: 12px;
+    border-color: #d1d5db;
+    min-height: 44px;
+    margin-bottom: 10px;
+}
+
+.stepCard .css-1u9des2-indicatorSeparator {
+    display: none;
+}
+
+@media (max-width: 520px) {
+    .stepCard {
+        padding: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .typeSubjectButton,
+    .person,
+    .number,
+    .gender {
+        gap: 8px;
+    }
+}

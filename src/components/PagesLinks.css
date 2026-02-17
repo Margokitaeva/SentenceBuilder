@@ -1,0 +1,47 @@
+div.links {
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+    width:  80%;
+    padding: 20px 0 20px 0;
+    margin: 0 auto;
+}
+
+.links .PageLink {
+    display: block;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+}
+
+.links .PageLink:hover {
+    
+    color: black;
+}
+
+.links .ActivePageLink {
+    font-weight: bolder;
+}
+
+.navIcon {
+    min-width: 10px;
+    height: 10px;
+    transform: translate(15px, -10px) scale(3.5);
+    margin-right: 10px;
+}
+
+.appName {
+    margin-left: 10px;
+}
+
+@media only all and (max-width: 615px) {
+    div.links {
+        overflow-y: auto;
+        overflow-x: visible;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+
+}

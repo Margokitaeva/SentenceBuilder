@@ -1,0 +1,114 @@
+[
+	{
+		"id": 1,
+		"person": "1",
+		"number": "single",
+		"gender": null,
+		"forms": {
+			"nom": "я",
+			"gen": "мяне",
+			"dat": "мне",
+			"acc": "мяне",
+			"ins": "мною",
+			"loc": "мне"
+		}
+	},
+	{
+		"id": 2,
+		"person": "2",
+		"number": "single",
+		"gender": null,
+		"forms": {
+			"nom": "ты",
+			"gen": "цябе",
+			"dat": "табе",
+			"acc": "цябе",
+			"ins": "табою",
+			"loc": "табе"
+		}
+	},
+	{
+		"id": 3,
+		"person": "3",
+		"number": "single",
+		"gender": "m",
+		"forms": {
+			"nom": "ён",
+			"gen": "яго",
+			"dat": "яму",
+			"acc": "яго",
+			"ins": "ім",
+			"loc": "ім"
+		}
+	},
+	{
+		"id": 4,
+		"person": "3",
+		"number": "single",
+		"gender": "f",
+		"forms": {
+			"nom": "яна",
+			"gen": "яе",
+			"dat": "ёй",
+			"acc": "яе",
+			"ins": "ёю",
+			"loc": "ёй"
+		}
+	},
+	{
+		"id": 5,
+		"person": "3",
+		"number": "single",
+		"gender": "n",
+		"forms": {
+			"nom": "яно",
+			"gen": "яго",
+			"dat": "яму",
+			"acc": "яго",
+			"ins": "ім",
+			"loc": "ім"
+		}
+	},
+	{
+		"id": 6,
+		"person": "1",
+		"number": "plural",
+		"gender": null,
+		"forms": {
+			"nom": "мы",
+			"gen": "нас",
+			"dat": "нам",
+			"acc": "нас",
+			"ins": "намі",
+			"loc": "нас"
+		}
+	},
+	{
+		"id": 7,
+		"person": "2",
+		"number": "plural",
+		"gender": null,
+		"forms": {
+			"nom": "вы",
+			"gen": "вас",
+			"dat": "вам",
+			"acc": "вас",
+			"ins": "вамі",
+			"loc": "вас"
+		}
+	},
+	{
+		"id": 8,
+		"person": "3",
+		"number": "plural",
+		"gender": null,
+		"forms": {
+			"nom": "яны",
+			"gen": "іх",
+			"dat": "ім",
+			"acc": "іх",
+			"ins": "імі",
+			"loc": "іх"
+		}
+	}
+]

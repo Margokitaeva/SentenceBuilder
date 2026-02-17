@@ -1,0 +1,6555 @@
+[
+    {
+        "id": 1,
+        "word": "быць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": null,
+            "negative": null,
+            "interrogative": null
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "ёсць",
+                        "2": "ёсць",
+                        "3": "ёсць"
+                    },
+                    "plural": {
+                        "1": "ёсць",
+                        "2": "ёсць",
+                        "3": "ёсць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "быў",
+                        "f": "была",
+                        "n": "было"
+                    },
+                    "plural": "былі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду",
+                        "2": "будзеш",
+                        "3": "будзе"
+                    },
+                    "plural": {
+                        "1": "будзем",
+                        "2": "будзеце",
+                        "3": "будуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "будзь"
+                },
+                "plural": {
+                    "1": "будзем",
+                    "2": "будзьце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": null
+            }
+        }
+    },
+    {
+        "id": 2,
+        "word": "махнуць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "махнуў",
+                        "f": "махнула",
+                        "n": "махнула"
+                    },
+                    "plural": "махнулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "махну",
+                        "2": "махнеш",
+                        "3": "махне"
+                    },
+                    "plural": {
+                        "1": "махнем",
+                        "2": "махнеце",
+                        "3": "махнуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "махні"
+                },
+                "plural": {
+                    "1": "махнем",
+                    "2": "махніце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "махнуты",
+                        "f": "махнутая",
+                        "n": "махнутае"
+                    },
+                    "plural": "махнутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 3,
+        "word": "убачыць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "убачыў",
+                        "f": "убачыла",
+                        "n": "убачыла"
+                    },
+                    "plural": "убачылі"
+                },
+                "future": {
+                    "single": {
+                        "1": "убачу",
+                        "2": "убачыш",
+                        "3": "убачыць"
+                    },
+                    "plural": {
+                        "1": "убачым",
+                        "2": "убачыце",
+                        "3": "убачаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "убач"
+                },
+                "plural": {
+                    "1": "убачым",
+                    "2": "убачце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "ўбачаны",
+                        "f": "ўбачаная",
+                        "n": "ўбачанае"
+                    },
+                    "plural": "ўбачаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 4,
+        "word": "адчуваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "адчуваю",
+                        "2": "адчуваеш",
+                        "3": "адчувае"
+                    },
+                    "plural": {
+                        "1": "адчуваем",
+                        "2": "адчуваеце",
+                        "3": "адчуваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "адчуваў",
+                        "f": "адчувала",
+                        "n": "адчувала"
+                    },
+                    "plural": "адчувалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду адчуваць",
+                        "2": "будзеш адчуваць",
+                        "3": "будзе адчуваць"
+                    },
+                    "plural": {
+                        "1": "будзем адчуваць",
+                        "2": "будзеце адчуваць",
+                        "3": "будуць адчуваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "адчувай"
+                },
+                "plural": {
+                    "1": "адчуваем",
+                    "2": "адчувайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "адчувальны",
+                    "plural": "адчувальныя"
+                },
+                "past": {
+                    "single": {
+                        "m": "адчуваны",
+                        "f": "адчуваная",
+                        "n": "адчуванае"
+                    },
+                    "plural": "адчуваныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 5,
+        "word": "адчыніць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "адчыніў",
+                        "f": "адчыніла",
+                        "n": "адчыніла"
+                    },
+                    "plural": "адчынілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "адчыню",
+                        "2": "адчыніш",
+                        "3": "адчыніць"
+                    },
+                    "plural": {
+                        "1": "адчынім",
+                        "2": "адчыніце",
+                        "3": "адчыняць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "адчыні"
+                },
+                "plural": {
+                    "1": "адчынім",
+                    "2": "адчыніце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "адчынены",
+                        "f": "адчыненая",
+                        "n": "адчыненае"
+                    },
+                    "plural": "адчыненыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 6,
+        "word": "спытаць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "спытаў",
+                        "f": "спытала",
+                        "n": "спытала"
+                    },
+                    "plural": "спыталі"
+                },
+                "future": {
+                    "single": {
+                        "1": "спытаю",
+                        "2": "спытаеш",
+                        "3": "спытае"
+                    },
+                    "plural": {
+                        "1": "спытаем",
+                        "2": "спытаеце",
+                        "3": "спытаюць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "спытай"
+                },
+                "plural": {
+                    "1": "спытаем",
+                    "2": "спытайце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "спытаны",
+                        "f": "спытаная",
+                        "n": "спытанае"
+                    },
+                    "plural": "спытаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 7,
+        "word": "гарэць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": null,
+            "negative": null,
+            "interrogative": null
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "гару",
+                        "2": "гарыш",
+                        "3": "гарыць"
+                    },
+                    "plural": {
+                        "1": "гарым",
+                        "2": "гарыце",
+                        "3": "гараць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "гарэў",
+                        "f": "гарэла",
+                        "n": "гарэла"
+                    },
+                    "plural": "гарэлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду гарэць",
+                        "2": "будзеш гарэць",
+                        "3": "будзе гарэць"
+                    },
+                    "plural": {
+                        "1": "будзем гарэць",
+                        "2": "будзеце гарэць",
+                        "3": "будуць гарэць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "гары"
+                },
+                "plural": {
+                    "1": "гарым",
+                    "2": "гарыце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": null
+            }
+        }
+    },
+    {
+        "id": 8,
+        "word": "чуць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "чую",
+                        "2": "чуеш",
+                        "3": "чуе"
+                    },
+                    "plural": {
+                        "1": "чуем",
+                        "2": "чуеце",
+                        "3": "чуюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "чуў",
+                        "f": "чула",
+                        "n": "чула"
+                    },
+                    "plural": "чулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду чуць",
+                        "2": "будзеш чуць",
+                        "3": "будзе чуць"
+                    },
+                    "plural": {
+                        "1": "будзем чуць",
+                        "2": "будзеце чуць",
+                        "3": "будуць чуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "чуй"
+                },
+                "plural": {
+                    "1": "чуем",
+                    "2": "чуйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "чуты",
+                    "plural": "чутыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "чуты",
+                        "f": "чутая",
+                        "n": "чутае"
+                    },
+                    "plural": "чутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 9,
+        "word": "апусціць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "апусціў",
+                        "f": "апусціла",
+                        "n": "апусціла"
+                    },
+                    "plural": "апусцілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "апушчу",
+                        "2": "апусціш",
+                        "3": "апусціць"
+                    },
+                    "plural": {
+                        "1": "апусцім",
+                        "2": "апусціце",
+                        "3": "апусцяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "апусці"
+                },
+                "plural": {
+                    "1": "апусцім",
+                    "2": "апусціце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "апушчаны",
+                        "f": "апушчаная",
+                        "n": "апушчанае"
+                    },
+                    "plural": "апушчаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 10,
+        "word": "даць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "даў",
+                        "f": "дала",
+                        "n": "дала"
+                    },
+                    "plural": "далі"
+                },
+                "future": {
+                    "single": {
+                        "1": "дам",
+                        "2": "дасі",
+                        "3": "дасць"
+                    },
+                    "plural": {
+                        "1": "дамо",
+                        "2": "дасце",
+                        "3": "дадуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "дай"
+                },
+                "plural": {
+                    "1": "дадзім",
+                    "2": "дайце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "дадзены",
+                        "f": "дадзеная",
+                        "n": "дадзенае"
+                    },
+                    "plural": "дадзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 11,
+        "word": "працягнуць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "працягнуў",
+                        "f": "працягнула",
+                        "n": "працягнула"
+                    },
+                    "plural": "працягнулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "працягну",
+                        "2": "працягнеш",
+                        "3": "працягне"
+                    },
+                    "plural": {
+                        "1": "працягнем",
+                        "2": "працягнеце",
+                        "3": "працягнуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "працягні"
+                },
+                "plural": {
+                    "1": "працягнем",
+                    "2": "працягніце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "працягнуты",
+                        "f": "працягнутая",
+                        "n": "працягнутае"
+                    },
+                    "plural": "працягнутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 12,
+        "word": "рабіць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "раблю",
+                        "2": "робіш",
+                        "3": "робіць"
+                    },
+                    "plural": {
+                        "1": "робім",
+                        "2": "робіце",
+                        "3": "робяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "рабіў",
+                        "f": "рабіла",
+                        "n": "рабіла"
+                    },
+                    "plural": "рабілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду рабіць",
+                        "2": "будзеш рабіць",
+                        "3": "будзе рабіць"
+                    },
+                    "plural": {
+                        "1": "будзем рабіць",
+                        "2": "будзеце рабіць",
+                        "3": "будуць рабіць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "рабі"
+                },
+                "plural": {
+                    "1": "робім",
+                    "2": "рабіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "робячы",
+                    "plural": "робячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "зроблены",
+                        "f": "зробленая",
+                        "n": "зробленае"
+                    },
+                    "plural": "зробленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 13,
+        "word": "зрабіць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "зрабіў",
+                        "f": "зрабіла",
+                        "n": "зрабіла"
+                    },
+                    "plural": "зрабілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "зраблю",
+                        "2": "зробіш",
+                        "3": "зробіць"
+                    },
+                    "plural": {
+                        "1": "зробім",
+                        "2": "зробіце",
+                        "3": "зробяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "зрабі"
+                },
+                "plural": {
+                    "1": "зробім",
+                    "2": "зрабіце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "зроблены",
+                        "f": "зробленая",
+                        "n": "зробленае"
+                    },
+                    "plural": "зробленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 14,
+        "word": "падняць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "падняў",
+                        "f": "падняла",
+                        "n": "падняло"
+                    },
+                    "plural": "паднялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "падніму",
+                        "2": "паднімеш",
+                        "3": "падніме"
+                    },
+                    "plural": {
+                        "1": "паднімем",
+                        "2": "паднімеце",
+                        "3": "паднімуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "паднімі"
+                },
+                "plural": {
+                    "1": "паднімем",
+                    "2": "падніміце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "падняты",
+                        "f": "паднятая",
+                        "n": "паднятае"
+                    },
+                    "plural": "паднятыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 15,
+        "word": "мець",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "маю",
+                        "2": "маеш",
+                        "3": "мае"
+                    },
+                    "plural": {
+                        "1": "маем",
+                        "2": "маеце",
+                        "3": "маюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "меў",
+                        "f": "мела",
+                        "n": "мела"
+                    },
+                    "plural": "мелі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду мець",
+                        "2": "будзеш мець",
+                        "3": "будзе мець"
+                    },
+                    "plural": {
+                        "1": "будзем мець",
+                        "2": "будзеце мець",
+                        "3": "будуць мець"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "май"
+                },
+                "plural": {
+                    "1": "маем",
+                    "2": "майце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "меўшы",
+                        "f": "меўшая",
+                        "n": "меўшае"
+                    },
+                    "plural": "меўшыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 16,
+        "word": "баяцца",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "gen",
+            "negative": "gen",
+            "interrogative": "gen"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "баюся",
+                        "2": "баішся",
+                        "3": "баіцца"
+                    },
+                    "plural": {
+                        "1": "баімся",
+                        "2": "баіцеся",
+                        "3": "баяцца"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "баяўся",
+                        "f": "баялася",
+                        "n": "баялася"
+                    },
+                    "plural": "баяліся"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду баяцца",
+                        "2": "будзеш баяцца",
+                        "3": "будзе баяцца"
+                    },
+                    "plural": {
+                        "1": "будзем баяцца",
+                        "2": "будзеце баяцца",
+                        "3": "будуць баяцца"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "бойся"
+                },
+                "plural": {
+                    "1": "будзем баяцца",
+                    "2": "бойцеся"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "баячыся",
+                    "plural": "баячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": null,
+                        "f": null,
+                        "n": null
+                    },
+                    "plural": null
+                }
+            }
+        }
+    },
+    {
+        "id": 17,
+        "word": "здарыцца",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": null,
+            "negative": null,
+            "interrogative": null
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": null,
+                        "2": null,
+                        "3": null
+                    },
+                    "plural": {
+                        "1": null,
+                        "2": null,
+                        "3": null
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "здарыўся",
+                        "f": "здарылася",
+                        "n": "здарылася"
+                    },
+                    "plural": "здарылася"
+                },
+                "future": {
+                    "single": {
+                        "1": "здарыуся",
+                        "2": "здарышся",
+                        "3": "здарыцца"
+                    },
+                    "plural": {
+                        "1": "здарыемся",
+                        "2": "здарыецеся",
+                        "3": "здарацца"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": null
+                },
+                "plural": {
+                    "1": null,
+                    "2": null
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": null,
+                    "plural": null
+                },
+                "past": {
+                    "single": {
+                        "m": null,
+                        "f": null,
+                        "n": null
+                    },
+                    "plural": null
+                }
+            }
+        }
+    },
+    {
+        "id": 18,
+        "word": "видаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": null,
+                        "2": null,
+                        "3": "відаць"
+                    },
+                    "plural": {
+                        "1": null,
+                        "2": null,
+                        "3": "відаць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "відаць было",
+                        "f": "відаць было",
+                        "n": "відаць было"
+                    },
+                    "plural": "відаць было"
+                },
+                "future": {
+                    "single": {
+                        "1": null,
+                        "2": null,
+                        "3": "будзе відаць"
+                    },
+                    "plural": {
+                        "1": null,
+                        "2": null,
+                        "3": "будзе відаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": null
+                },
+                "plural": {
+                    "1": null,
+                    "2": null
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": null,
+                    "plural": null
+                },
+                "past": {
+                    "single": {
+                        "m": null,
+                        "f": null,
+                        "n": null
+                    },
+                    "plural": null
+                }
+            }
+        }
+    },
+    {
+        "id": 19,
+        "word": "узяць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": null,
+                        "2": null,
+                        "3": null
+                    },
+                    "plural": {
+                        "1": null,
+                        "2": null,
+                        "3": null
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "узяў",
+                        "f": "узяла",
+                        "n": "узяло"
+                    },
+                    "plural": "узялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "вазьму",
+                        "2": "возьмеш",
+                        "3": "возьме"
+                    },
+                    "plural": {
+                        "1": "возьмем",
+                        "2": "возьмеце",
+                        "3": "возьмуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "вазьмі"
+                },
+                "plural": {
+                    "1": "вазьмем",
+                    "2": "вазьміце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": null,
+                    "plural": null
+                },
+                "past": {
+                    "single": {
+                        "m": "узяты",
+                        "f": "узятая",
+                        "n": "узятае"
+                    },
+                    "plural": "узятыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 20,
+        "word": "спыніць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": null,
+                        "2": null,
+                        "3": null
+                    },
+                    "plural": {
+                        "1": null,
+                        "2": null,
+                        "3": null
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "спыніў",
+                        "f": "спыніла",
+                        "n": "спыніла"
+                    },
+                    "plural": "спынілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "спыню",
+                        "2": "спыніш",
+                        "3": "спыніць"
+                    },
+                    "plural": {
+                        "1": "спынім",
+                        "2": "спыніце",
+                        "3": "спыняць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "спыні"
+                },
+                "plural": {
+                    "1": "спынім",
+                    "2": "спыніце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": null,
+                    "plural": null
+                },
+                "past": {
+                    "single": {
+                        "m": "спынены",
+                        "f": "спыненая",
+                        "n": "спыненае"
+                    },
+                    "plural": "спыненыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 21,
+        "word": "пазнаць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "пазнаў",
+                        "f": "пазнала",
+                        "n": "пазнала"
+                    },
+                    "plural": "пазналі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пазнаю",
+                        "2": "пазнаеш",
+                        "3": "пазнае"
+                    },
+                    "plural": {
+                        "1": "пазнаем",
+                        "2": "пазнаеце",
+                        "3": "пазнаюць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пазнай"
+                },
+                "plural": {
+                    "1": "пазнаем",
+                    "2": "пазнайце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "пазнаны",
+                        "f": "пазнаная",
+                        "n": "пазнанае"
+                    },
+                    "plural": "пазнаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 22,
+        "word": "засунуць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "засунуў",
+                        "f": "засунула",
+                        "n": "засунула"
+                    },
+                    "plural": "засунулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "засуну",
+                        "2": "засунеш",
+                        "3": "засуне"
+                    },
+                    "plural": {
+                        "1": "засунем",
+                        "2": "засунеце",
+                        "3": "засунуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "засунь"
+                },
+                "plural": {
+                    "1": "засунем",
+                    "2": "засуньце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "засунуты",
+                        "f": "засунутая",
+                        "n": "засунутае"
+                    },
+                    "plural": "засунутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 23,
+        "word": "кінуць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "кінуў",
+                        "f": "кінула",
+                        "n": "кінула"
+                    },
+                    "plural": "кінулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "кіну",
+                        "2": "кінеш",
+                        "3": "кіне"
+                    },
+                    "plural": {
+                        "1": "кінем",
+                        "2": "кінеце",
+                        "3": "кінуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "кінь"
+                },
+                "plural": {
+                    "1": "кінем",
+                    "2": "кіньце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "кінуты",
+                        "f": "кінутая",
+                        "n": "кінутае"
+                    },
+                    "plural": "кінутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 24,
+        "word": "расчыніць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "расчыніў",
+                        "f": "расчыніла",
+                        "n": "расчыніла"
+                    },
+                    "plural": "расчынілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "расчыню",
+                        "2": "расчыніш",
+                        "3": "расчыніць"
+                    },
+                    "plural": {
+                        "1": "расчынім",
+                        "2": "расчыніце",
+                        "3": "расчыняць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "расчыні"
+                },
+                "plural": {
+                    "1": "расчынім",
+                    "2": "расчыніце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "расчынены",
+                        "f": "расчыненая",
+                        "n": "расчыненае"
+                    },
+                    "plural": "расчыненыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 25,
+        "word": "пакінуць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "пакінуў",
+                        "f": "пакінула",
+                        "n": "пакінула"
+                    },
+                    "plural": "пакінулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пакіну",
+                        "2": "пакінеш",
+                        "3": "пакіне"
+                    },
+                    "plural": {
+                        "1": "пакінем",
+                        "2": "пакінеце",
+                        "3": "пакінуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пакінь"
+                },
+                "plural": {
+                    "1": "пакінем",
+                    "2": "пакіньце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "пакінуты",
+                        "f": "пакінутая",
+                        "n": "пакінутае"
+                    },
+                    "plural": "пакінутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 26,
+        "word": "любіць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "люблю",
+                        "2": "любіш",
+                        "3": "любіць"
+                    },
+                    "plural": {
+                        "1": "любім",
+                        "2": "любіце",
+                        "3": "любяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "любіў",
+                        "f": "любіла",
+                        "n": "любіла"
+                    },
+                    "plural": "любілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду любіць",
+                        "2": "будзеш любіць",
+                        "3": "будзе любіць"
+                    },
+                    "plural": {
+                        "1": "будзем любіць",
+                        "2": "будзеце любіць",
+                        "3": "будуць любіць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "любі"
+                },
+                "plural": {
+                    "1": "любім",
+                    "2": "любіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "любячы",
+                    "plural": "любячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "любімы",
+                        "f": "любімая",
+                        "n": "любімае"
+                    },
+                    "plural": "любімыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 27,
+        "word": "мець",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "маю",
+                        "2": "маеш",
+                        "3": "мае"
+                    },
+                    "plural": {
+                        "1": "маем",
+                        "2": "маеце",
+                        "3": "маюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "меў",
+                        "f": "мела",
+                        "n": "мела"
+                    },
+                    "plural": "мелі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду мець",
+                        "2": "будзеш мець",
+                        "3": "будзе мець"
+                    },
+                    "plural": {
+                        "1": "будзем мець",
+                        "2": "будзеце мець",
+                        "3": "будуць мець"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "май"
+                },
+                "plural": {
+                    "1": "маем",
+                    "2": "майце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "маючы",
+                    "plural": "маючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "меўшы",
+                        "f": "меўшая",
+                        "n": "меўшае"
+                    },
+                    "plural": "меўшыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 28,
+        "word": "пераступіць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "пераступлю",
+                        "2": "пераступіш",
+                        "3": "пераступіць"
+                    },
+                    "plural": {
+                        "1": "пераступім",
+                        "2": "пераступіце",
+                        "3": "пераступяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "пераступіў",
+                        "f": "пераступіла",
+                        "n": "пераступіла"
+                    },
+                    "plural": "пераступілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пераступлю",
+                        "2": "пераступіш",
+                        "3": "пераступіць"
+                    },
+                    "plural": {
+                        "1": "пераступім",
+                        "2": "пераступіце",
+                        "3": "пераступяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пераступі"
+                },
+                "plural": {
+                    "1": "пераступім",
+                    "2": "пераступіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "пераступіўшы",
+                    "plural": "пераступіўшыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "пераступлены",
+                        "f": "пераступленая",
+                        "n": "пераступленае"
+                    },
+                    "plural": "пераступленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 29,
+        "word": "адвесці",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "адвяду",
+                        "2": "адвядзеш",
+                        "3": "адвядзе"
+                    },
+                    "plural": {
+                        "1": "адвядзем",
+                        "2": "адвядзеце",
+                        "3": "адвядуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "адвёў",
+                        "f": "адвяла",
+                        "n": "адвяло"
+                    },
+                    "plural": "адвялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "адвяду",
+                        "2": "адвядзеш",
+                        "3": "адвядзе"
+                    },
+                    "plural": {
+                        "1": "адвядзем",
+                        "2": "адвядзеце",
+                        "3": "адвядуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "адвядзі"
+                },
+                "plural": {
+                    "1": "адвядзем",
+                    "2": "адвядзіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "адвёўшы",
+                    "plural": "адвёўшыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "адведзены",
+                        "f": "адведзеная",
+                        "n": "адведзенае"
+                    },
+                    "plural": "адведзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 30,
+        "word": "паказаць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "пакажу",
+                        "2": "пакажаш",
+                        "3": "пакажа"
+                    },
+                    "plural": {
+                        "1": "пакажам",
+                        "2": "пакажаце",
+                        "3": "пакажуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "паказаў",
+                        "f": "паказала",
+                        "n": "паказала"
+                    },
+                    "plural": "паказалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пакажу",
+                        "2": "пакажаш",
+                        "3": "пакажа"
+                    },
+                    "plural": {
+                        "1": "пакажам",
+                        "2": "пакажаце",
+                        "3": "пакажуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пакажы"
+                },
+                "plural": {
+                    "1": "пакажам",
+                    "2": "пакажыце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "паказаўшы",
+                    "plural": "паказаўшыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "паказаны",
+                        "f": "паказаная",
+                        "n": "паказанае"
+                    },
+                    "plural": "паказаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 31,
+        "word": "трасці",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "трашу",
+                        "2": "трасеш",
+                        "3": "трасe"
+                    },
+                    "plural": {
+                        "1": "трасем",
+                        "2": "трасяце",
+                        "3": "трасуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "трас",
+                        "f": "трасла",
+                        "n": "трасла"
+                    },
+                    "plural": "трасли"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду трасці",
+                        "2": "будзеш трасці",
+                        "3": "будзе трасці"
+                    },
+                    "plural": {
+                        "1": "будзем трасці",
+                        "2": "будзеце трасці",
+                        "3": "будуць трасці"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "траси"
+                },
+                "plural": {
+                    "1": "трасем",
+                    "2": "трасьце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "трасучы",
+                    "plural": "трасучыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "трасены",
+                        "f": "трасеная",
+                        "n": "трасенае"
+                    },
+                    "plural": "трасеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 32,
+        "word": "зняць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "зняў",
+                        "f": "зняла",
+                        "n": "зняло"
+                    },
+                    "plural": "знялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "зніму",
+                        "2": "знімеш",
+                        "3": "зніме"
+                    },
+                    "plural": {
+                        "1": "знімем",
+                        "2": "знімеце",
+                        "3": "знімуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "знімі"
+                },
+                "plural": {
+                    "1": "знімем",
+                    "2": "зніміце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "зняты",
+                        "f": "знятая",
+                        "n": "знятае"
+                    },
+                    "plural": "знятыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 33,
+        "word": "прасіць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "прашу",
+                        "2": "просіш",
+                        "3": "просіць"
+                    },
+                    "plural": {
+                        "1": "просім",
+                        "2": "просіце",
+                        "3": "просяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "просіў",
+                        "f": "просіла",
+                        "n": "просіла"
+                    },
+                    "plural": "просілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду прасіць",
+                        "2": "будзеш прасіць",
+                        "3": "будзе прасіць"
+                    },
+                    "plural": {
+                        "1": "будзем прасіць",
+                        "2": "будзеце прасіць",
+                        "3": "будуць прасіць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "прасі"
+                },
+                "plural": {
+                    "1": "просім",
+                    "2": "прасіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "просячы",
+                    "plural": "просячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "прошаны",
+                        "f": "прошаная",
+                        "n": "прошанае"
+                    },
+                    "plural": "прошаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 34,
+        "word": "папрасіць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "папрасіў",
+                        "f": "папрасіла",
+                        "n": "папрасіла"
+                    },
+                    "plural": "папрасілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "папрашу",
+                        "2": "папросіш",
+                        "3": "папросіць"
+                    },
+                    "plural": {
+                        "1": "папросім",
+                        "2": "папросіце",
+                        "3": "папросяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "папрасі"
+                },
+                "plural": {
+                    "1": "папросім",
+                    "2": "папрасіце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "папрошаны",
+                        "f": "папрошаная",
+                        "n": "папрошанае"
+                    },
+                    "plural": "папрошаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 35,
+        "word": "пазнаць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "пазнаў",
+                        "f": "пазнала",
+                        "n": "пазнала"
+                    },
+                    "plural": "пазналі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пазнаю",
+                        "2": "пазнаеш",
+                        "3": "пазнае"
+                    },
+                    "plural": {
+                        "1": "пазнаем",
+                        "2": "пазнаеце",
+                        "3": "пазнаюць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пазнай"
+                },
+                "plural": {
+                    "1": "пазнаем",
+                    "2": "пазнайце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "пазнаны",
+                        "f": "пазнаная",
+                        "n": "пазнанае"
+                    },
+                    "plural": "пазнаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 36,
+        "word": "збіраць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "збіраю",
+                        "2": "збіраеш",
+                        "3": "збірае"
+                    },
+                    "plural": {
+                        "1": "збіраем",
+                        "2": "збіраеце",
+                        "3": "збіраюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "збіраў",
+                        "f": "збірала",
+                        "n": "збірала"
+                    },
+                    "plural": "збіралі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду збіраць",
+                        "2": "будзеш збіраць",
+                        "3": "будзе збіраць"
+                    },
+                    "plural": {
+                        "1": "будзем збіраць",
+                        "2": "будзеце збіраць",
+                        "3": "будуць збіраць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "збірай"
+                },
+                "plural": {
+                    "1": "збірайма",
+                    "2": "збірайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "збіраючы",
+                    "plural": "збіраючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "збіраны",
+                        "f": "збіраная",
+                        "n": "збіранае"
+                    },
+                    "plural": "збіраныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 37,
+        "word": "развесці",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "развёў",
+                        "f": "развяла",
+                        "n": "развяло"
+                    },
+                    "plural": "развялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "развяду",
+                        "2": "развядзеш",
+                        "3": "развядзе"
+                    },
+                    "plural": {
+                        "1": "развядзём",
+                        "2": "развядзеце",
+                        "3": "развядуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "развядзі"
+                },
+                "plural": {
+                    "1": "развядзём",
+                    "2": "развядзіце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "разведзены",
+                        "f": "разведзеная",
+                        "n": "разведзенае"
+                    },
+                    "plural": "разведзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 38,
+        "word": "павярнуць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "павярнуў",
+                        "f": "павярнула",
+                        "n": "павярнула"
+                    },
+                    "plural": "павярнулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "павярну",
+                        "2": "павярнеш",
+                        "3": "паверне"
+                    },
+                    "plural": {
+                        "1": "павернем",
+                        "2": "павернеце",
+                        "3": "павернуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "павярні"
+                },
+                "plural": {
+                    "1": "павернем",
+                    "2": "павярніце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "павернуты",
+                        "f": "павернутая",
+                        "n": "павернутае"
+                    },
+                    "plural": "павернутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 39,
+        "word": "слухаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "слухаю",
+                        "2": "слухаеш",
+                        "3": "слухае"
+                    },
+                    "plural": {
+                        "1": "слухаем",
+                        "2": "слухаеце",
+                        "3": "слухаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "слухаў",
+                        "f": "слухала",
+                        "n": "слухала"
+                    },
+                    "plural": "слухалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду слухаць",
+                        "2": "будзеш слухаць",
+                        "3": "будзе слухаць"
+                    },
+                    "plural": {
+                        "1": "будзем слухаць",
+                        "2": "будзеце слухаць",
+                        "3": "будуць слухаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "слухай"
+                },
+                "plural": {
+                    "1": "слухайма",
+                    "2": "слухайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "слухаючы",
+                    "plural": "слухаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "слуханы",
+                        "f": "слуханая",
+                        "n": "слуханае"
+                    },
+                    "plural": "слуханыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 40,
+        "word": "знайсці",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "знайшоў",
+                        "f": "знайшла",
+                        "n": "знайшло"
+                    },
+                    "plural": "знайшлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "знайду",
+                        "2": "знойдзеш",
+                        "3": "знойдзе"
+                    },
+                    "plural": {
+                        "1": "знойдзем",
+                        "2": "знойдзеце",
+                        "3": "знойдуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "знайдзі"
+                },
+                "plural": {
+                    "1": "знойдзем",
+                    "2": "знайдзіце"
+                }
+            },
+            "passive": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "знойдзены",
+                        "f": "знойдзеная",
+                        "n": "знойдзенае"
+                    },
+                    "plural": "знойдзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 41,
+        "word": "махаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "ins",
+            "negative": "ins",
+            "interrogative": "ins"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "махaю",
+                        "2": "махaеш",
+                        "3": "махaе"
+                    },
+                    "plural": {
+                        "1": "махaем",
+                        "2": "махaеце",
+                        "3": "махaюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "махaў",
+                        "f": "махaла",
+                        "n": "махaла"
+                    },
+                    "plural": "махaлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду махаць",
+                        "2": "будзеш махаць",
+                        "3": "будзе махаць"
+                    },
+                    "plural": {
+                        "1": "будзем махаць",
+                        "2": "будзеце махаць",
+                        "3": "будуць махаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "махай"
+                },
+                "plural": {
+                    "1": "махайма",
+                    "2": "махайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "махaючы",
+                    "plural": "махaючыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "махaны",
+                        "f": "махaная",
+                        "n": "махaнае"
+                    },
+                    "plural": "махaныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 42,
+        "word": "паставіць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "паставіў",
+                        "f": "паставіла",
+                        "n": "паставіла"
+                    },
+                    "plural": "паставілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пастаўлю",
+                        "2": "паставіш",
+                        "3": "паставіць"
+                    },
+                    "plural": {
+                        "1": "паставім",
+                        "2": "паставіце",
+                        "3": "паставяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пастаў"
+                },
+                "plural": {
+                    "1": "паставім",
+                    "2": "пастаўце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": null,
+                    "plural": null
+                },
+                "past": {
+                    "single": {
+                        "m": "пастаўлены",
+                        "f": "пастаўленая",
+                        "n": "пастаўленае"
+                    },
+                    "plural": "пастаўленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 43,
+        "word": "лавіць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "лаўлю",
+                        "2": "ловіш",
+                        "3": "ловіць"
+                    },
+                    "plural": {
+                        "1": "ловім",
+                        "2": "ловіце",
+                        "3": "ловяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "лавіў",
+                        "f": "лавіла",
+                        "n": "лавіла"
+                    },
+                    "plural": "лавілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду лавіць",
+                        "2": "будзеш лавіць",
+                        "3": "будзе лавіць"
+                    },
+                    "plural": {
+                        "1": "будзем лавіць",
+                        "2": "будзеце лавіць",
+                        "3": "будуць лавіць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "лаві"
+                },
+                "plural": {
+                    "1": "лавім",
+                    "2": "лавіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "лавячы",
+                    "plural": "лавячыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "лаўлены",
+                        "f": "лаўленая",
+                        "n": "лаўленае"
+                    },
+                    "plural": "лаўленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 44,
+        "word": "піць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "п’ю",
+                        "2": "п’еш",
+                        "3": "п’е"
+                    },
+                    "plural": {
+                        "1": "п’ём",
+                        "2": "п’яце",
+                        "3": "п’юць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "піўся",
+                        "f": "піла",
+                        "n": "піла"
+                    },
+                    "plural": "пілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду піць",
+                        "2": "будзеш піць",
+                        "3": "будзе піць"
+                    },
+                    "plural": {
+                        "1": "будзем піць",
+                        "2": "будзеце піць",
+                        "3": "будуць піць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пій"
+                },
+                "plural": {
+                    "1": "пійма",
+                    "2": "пійце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "п’ючы",
+                    "plural": "п’ючыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "пітаны",
+                        "f": "пітаная",
+                        "n": "пітанае"
+                    },
+                    "plural": "пітаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 45,
+        "word": "есці",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "ем",
+                        "2": "ясі",
+                        "3": "есць"
+                    },
+                    "plural": {
+                        "1": "ямо",
+                        "2": "ясце",
+                        "3": "ядуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "еў",
+                        "f": "ела",
+                        "n": "ела"
+                    },
+                    "plural": "елі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду есці",
+                        "2": "будзеш есці",
+                        "3": "будзе есці"
+                    },
+                    "plural": {
+                        "1": "будзем есці",
+                        "2": "будзеце есці",
+                        "3": "будуць есці"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "еж"
+                },
+                "plural": {
+                    "1": "ежма",
+                    "2": "ежце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "едучы",
+                    "plural": "едучыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "едзены",
+                        "f": "едзеная",
+                        "n": "едзенае"
+                    },
+                    "plural": "едзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 46,
+        "word": "пакруціць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    },
+                    "plural": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "пакруціў",
+                        "f": "пакруціла",
+                        "n": "пакруціла"
+                    },
+                    "plural": "пакруцілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пакручу",
+                        "2": "пакруціш",
+                        "3": "пакруціць"
+                    },
+                    "plural": {
+                        "1": "пакруцім",
+                        "2": "пакруціце",
+                        "3": "пакруцяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пакруці"
+                },
+                "plural": {
+                    "1": "пакруцім",
+                    "2": "пакруціце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "пакручаны",
+                    "plural": "пакручаныя"
+                },
+                "past": {
+                    "single": {
+                        "m": "пакручаны",
+                        "f": "пакручаная",
+                        "n": "пакручанае"
+                    },
+                    "plural": "пакручаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 47,
+        "word": "памагчы",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "dat",
+            "negative": "dat",
+            "interrogative": "dat"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    },
+                    "plural": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "памог",
+                        "f": "памагла",
+                        "n": "памагло"
+                    },
+                    "plural": "памаглі"
+                },
+                "future": {
+                    "single": {
+                        "1": "памагу",
+                        "2": "паможаш",
+                        "3": "паможа"
+                    },
+                    "plural": {
+                        "1": "паможам",
+                        "2": "паможаце",
+                        "3": "памогуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "памажы"
+                },
+                "plural": {
+                    "1": "паможам",
+                    "2": "памажыце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "памаганы",
+                    "plural": "памаганыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "памаганы",
+                        "f": "памаганая",
+                        "n": "памаганае"
+                    },
+                    "plural": "памаганыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 48,
+        "word": "схапіць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    },
+                    "plural": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "схапіў",
+                        "f": "схапіла",
+                        "n": "схапіла"
+                    },
+                    "plural": "схапілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "схаплю",
+                        "2": "схапіш",
+                        "3": "схапіць"
+                    },
+                    "plural": {
+                        "1": "схапім",
+                        "2": "схапіце",
+                        "3": "схапяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "схапі"
+                },
+                "plural": {
+                    "1": "схапім",
+                    "2": "схапіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "схоплены",
+                    "plural": "схопленыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "схоплены",
+                        "f": "схопленая",
+                        "n": "схопленае"
+                    },
+                    "plural": "схопленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 49,
+        "word": "несці",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "несу",
+                        "2": "несеш",
+                        "3": "несе"
+                    },
+                    "plural": {
+                        "1": "несам",
+                        "2": "несаце",
+                        "3": "несуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "нес",
+                        "f": "несла",
+                        "n": "несла"
+                    },
+                    "plural": "неслі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду несці",
+                        "2": "будзеш несці",
+                        "3": "будзе несці"
+                    },
+                    "plural": {
+                        "1": "будзем несці",
+                        "2": "будзеце несці",
+                        "3": "будуць несці"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "несі"
+                },
+                "plural": {
+                    "1": "несам",
+                    "2": "несіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "нёсучы",
+                    "plural": "нёсучыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "несены",
+                        "f": "несеная",
+                        "n": "несенае"
+                    },
+                    "plural": "несеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 50,
+        "word": "выцерці",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    },
+                    "plural": {
+                        "1": "—",
+                        "2": "—",
+                        "3": "—"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "выцер",
+                        "f": "выцерла",
+                        "n": "выцерла"
+                    },
+                    "plural": "выцерлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "выцеру",
+                        "2": "выцерэш",
+                        "3": "выцерэ"
+                    },
+                    "plural": {
+                        "1": "выцерэм",
+                        "2": "выцерэце",
+                        "3": "выцеруць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "выцеры"
+                },
+                "plural": {
+                    "1": "выцерэм",
+                    "2": "выцерэце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "выцерты",
+                    "plural": "выцертыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "выцерты",
+                        "f": "выцертая",
+                        "n": "выцертае"
+                    },
+                    "plural": "выцертыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 51,
+        "word": "ахапіць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "ахапіў",
+                        "f": "ахапіла",
+                        "n": "ахапіла"
+                    },
+                    "plural": "ахапілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "ахаплю",
+                        "2": "ахапіш",
+                        "3": "ахапіць"
+                    },
+                    "plural": {
+                        "1": "ахапім",
+                        "2": "ахапіце",
+                        "3": "ахапяць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "ахапі"
+                },
+                "plural": {
+                    "1": "ахапім",
+                    "2": "ахапіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "ахапляючы",
+                    "plural": "ахапляючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "ахоплены",
+                        "f": "ахопленая",
+                        "n": "ахопленае"
+                    },
+                    "plural": "ахопленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 52,
+        "word": "купляць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "купляю",
+                        "2": "купляеш",
+                        "3": "купляе"
+                    },
+                    "plural": {
+                        "1": "купляем",
+                        "2": "купляеце",
+                        "3": "купляюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "купляў",
+                        "f": "купляла",
+                        "n": "купляла"
+                    },
+                    "plural": "куплялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду купляць",
+                        "2": "будзеш купляць",
+                        "3": "будзе купляць"
+                    },
+                    "plural": {
+                        "1": "будзем купляць",
+                        "2": "будзеце купляць",
+                        "3": "будуць купляць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "купляй"
+                },
+                "plural": {
+                    "1": "купляем",
+                    "2": "купляйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "купляючы",
+                    "plural": "купляючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "куплены",
+                        "f": "купленая",
+                        "n": "купленае"
+                    },
+                    "plural": "купленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 53,
+        "word": "падабацца",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "dat",
+            "negative": "dat",
+            "interrogative": "dat"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "падабаўся",
+                        "f": "падабалася",
+                        "n": "падабалася"
+                    },
+                    "plural": "падабаліся"
+                },
+                "future": {
+                    "single": {
+                        "1": "падабсу",
+                        "2": "падабсеш",
+                        "3": "падабсіць"
+                    },
+                    "plural": {
+                        "1": "падабсім",
+                        "2": "падабсіце",
+                        "3": "падабсуць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "падабсу"
+                },
+                "plural": {
+                    "1": "падабсім",
+                    "2": "падабсіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "падабаючы",
+                    "plural": "падабаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "падабаны",
+                        "f": "падабаная",
+                        "n": "падабанае"
+                    },
+                    "plural": "падабаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 54,
+        "word": "зауважыць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": null,
+                "past": {
+                    "single": {
+                        "m": "заўважыў",
+                        "f": "заўважыла",
+                        "n": "заўважыла"
+                    },
+                    "plural": "заўважылі"
+                },
+                "future": {
+                    "single": {
+                        "1": "заўважу",
+                        "2": "заўважыш",
+                        "3": "заўважыць"
+                    },
+                    "plural": {
+                        "1": "заўважым",
+                        "2": "заўважыце",
+                        "3": "заўважаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "заўваж"
+                },
+                "plural": {
+                    "1": "заўважым",
+                    "2": "заўважыце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "заўважаючы",
+                    "plural": "заўважаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "заўважаны",
+                        "f": "заўважаная",
+                        "n": "заўважанае"
+                    },
+                    "plural": "заўважаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 55,
+        "word": "шукаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "шукаю",
+                        "2": "шукаеш",
+                        "3": "шукае"
+                    },
+                    "plural": {
+                        "1": "шукаем",
+                        "2": "шукаеце",
+                        "3": "шукаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "шукаў",
+                        "f": "шукала",
+                        "n": "шукала"
+                    },
+                    "plural": "шукалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду шукаць",
+                        "2": "будзеш шукаць",
+                        "3": "будзе шукаць"
+                    },
+                    "plural": {
+                        "1": "будзем шукаць",
+                        "2": "будзеце шукаць",
+                        "3": "будуць шукаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "шукай"
+                },
+                "plural": {
+                    "1": "шукаем",
+                    "2": "шукайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "шукаючы",
+                    "plural": "шукаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "шуканы",
+                        "f": "шуканая",
+                        "n": "шуканае"
+                    },
+                    "plural": "шуканыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 56,
+        "word": "перавярнуць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "пераўраніваю",
+                        "2": "пераўраніваеш",
+                        "3": "пераўранівае"
+                    },
+                    "plural": {
+                        "1": "пераўраніваем",
+                        "2": "пераўраніваеце",
+                        "3": "пераўраніваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "перавярнуў",
+                        "f": "перавярнула",
+                        "n": "перавярнула"
+                    },
+                    "plural": "перавярнулі"
+                },
+                "future": {
+                    "single": {
+                        "1": "пераўраніваю",
+                        "2": "пераўраніваеш",
+                        "3": "пераўранівае"
+                    },
+                    "plural": {
+                        "1": "пераўраніваем",
+                        "2": "пераўраніваеце",
+                        "3": "пераўраніваюць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "перавярні"
+                },
+                "plural": {
+                    "1": "перавярнім",
+                    "2": "перавярніце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "перавяртаючы",
+                    "plural": "перавяртаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "перавернуты",
+                        "f": "перавернутая",
+                        "n": "перавернутае"
+                    },
+                    "plural": "перавернутыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 57,
+        "word": "налиць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "наліву",
+                        "2": "налівеш",
+                        "3": "налівае"
+                    },
+                    "plural": {
+                        "1": "налівем",
+                        "2": "налівеце",
+                        "3": "наліваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "наліў",
+                        "f": "налаўла",
+                        "n": "налаўла"
+                    },
+                    "plural": "налівалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "налю",
+                        "2": "наліеш",
+                        "3": "налее"
+                    },
+                    "plural": {
+                        "1": "налім",
+                        "2": "наліце",
+                        "3": "налюць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "налей"
+                },
+                "plural": {
+                    "1": "налейм",
+                    "2": "налейце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "наліваючы",
+                    "plural": "наліваючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "наліты",
+                        "f": "налятая",
+                        "n": "налятае"
+                    },
+                    "plural": "налітыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 58,
+        "word": "загадаць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "загадаю",
+                        "2": "загадаеш",
+                        "3": "загадае"
+                    },
+                    "plural": {
+                        "1": "загадаем",
+                        "2": "загадаеце",
+                        "3": "загадаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "загадаў",
+                        "f": "загадаўла",
+                        "n": "загадаўла"
+                    },
+                    "plural": "загадаўлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "загадаю",
+                        "2": "загадаеш",
+                        "3": "загадае"
+                    },
+                    "plural": {
+                        "1": "загадаем",
+                        "2": "загадаеце",
+                        "3": "загадаюць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "загадай"
+                },
+                "plural": {
+                    "1": "загадаем",
+                    "2": "загадайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "загадаючы",
+                    "plural": "загадаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "загадаваны",
+                        "f": "загадаваная",
+                        "n": "загадаванае"
+                    },
+                    "plural": "загадаваныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 59,
+        "word": "памятаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "памятаю",
+                        "2": "памятаеш",
+                        "3": "памятае"
+                    },
+                    "plural": {
+                        "1": "памятаем",
+                        "2": "памятаеце",
+                        "3": "памятаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "памятаў",
+                        "f": "памятала",
+                        "n": "памятала"
+                    },
+                    "plural": "памяталі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду памятаць",
+                        "2": "будзеш памятаць",
+                        "3": "будзе памятаць"
+                    },
+                    "plural": {
+                        "1": "будзем памятаць",
+                        "2": "будзеце памятаць",
+                        "3": "будуць памятаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "памятай"
+                },
+                "plural": {
+                    "1": "памятаем",
+                    "2": "памятаеце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "памятаючы",
+                    "plural": "памятаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "памятаемы",
+                        "f": "памятаемая",
+                        "n": "памятаемае"
+                    },
+                    "plural": "памятаемыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 60,
+        "word": "кахаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "кахаю",
+                        "2": "кахаш",
+                        "3": "кахае"
+                    },
+                    "plural": {
+                        "1": "кахаем",
+                        "2": "кахаеце",
+                        "3": "кахаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "кахаў",
+                        "f": "кахала",
+                        "n": "кахала"
+                    },
+                    "plural": "кахалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду кахаць",
+                        "2": "будзеш кахаць",
+                        "3": "будзе кахаць"
+                    },
+                    "plural": {
+                        "1": "будзем кахаць",
+                        "2": "будзеце кахаць",
+                        "3": "будуць кахаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "кахай"
+                },
+                "plural": {
+                    "1": "кахаем",
+                    "2": "кахайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "кахаючы",
+                    "plural": "кахаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "каханы",
+                        "f": "каханая",
+                        "n": "каханае"
+                    },
+                    "plural": "каханыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 61,
+        "word": "ненавідзець",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "ненавіджу",
+                        "2": "ненавідзіш",
+                        "3": "ненавідзіць"
+                    },
+                    "plural": {
+                        "1": "ненавідзім",
+                        "2": "ненавідзіце",
+                        "3": "ненавідзяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "ненавідзеў",
+                        "f": "ненавідзела",
+                        "n": "ненавідзела"
+                    },
+                    "plural": "ненавідзелі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду ненавідзець",
+                        "2": "будзеш ненавідзець",
+                        "3": "будзе ненавідзець"
+                    },
+                    "plural": {
+                        "1": "будзем ненавідзець",
+                        "2": "будзеце ненавідзець",
+                        "3": "будуць ненавідзець"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "ненавідзь"
+                },
+                "plural": {
+                    "1": "ненавідзім",
+                    "2": "ненавідзьце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "ненавідзячы",
+                    "plural": "ненавідзячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "ненавіджаны",
+                        "f": "ненавіджаная",
+                        "n": "ненавіджанае"
+                    },
+                    "plural": "ненавіджаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 62,
+        "word": "маляваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "малюю",
+                        "2": "малюеш",
+                        "3": "малюе"
+                    },
+                    "plural": {
+                        "1": "малюем",
+                        "2": "малюеце",
+                        "3": "малююць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "маляваў",
+                        "f": "малявала",
+                        "n": "малявала"
+                    },
+                    "plural": "малявалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду маляваць",
+                        "2": "будзеш маляваць",
+                        "3": "будзе маляваць"
+                    },
+                    "plural": {
+                        "1": "будзем маляваць",
+                        "2": "будзеце маляваць",
+                        "3": "будуць маляваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "малюй"
+                },
+                "plural": {
+                    "1": "малюем",
+                    "2": "малюйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "малюючы",
+                    "plural": "малюючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "намаляваны",
+                        "f": "намаляваная",
+                        "n": "намаляванае"
+                    },
+                    "plural": "намаляваныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 63,
+        "word": "будаваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "будаўлю",
+                        "2": "будаўліш",
+                        "3": "будаўліць"
+                    },
+                    "plural": {
+                        "1": "будаўлім",
+                        "2": "будаўліце",
+                        "3": "будаўляць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "будаваў",
+                        "f": "будавала",
+                        "n": "будавала"
+                    },
+                    "plural": "будавалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду будаваць",
+                        "2": "будзеш будаваць",
+                        "3": "будзе будаваць"
+                    },
+                    "plural": {
+                        "1": "будзем будаваць",
+                        "2": "будзеце будаваць",
+                        "3": "будуць будаваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "будаў"
+                },
+                "plural": {
+                    "1": "будаўлім",
+                    "2": "будаўце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "будаўчы",
+                    "plural": "будаўчыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "збудаваны",
+                        "f": "збудаваная",
+                        "n": "збудаванае"
+                    },
+                    "plural": "збудаваныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 64,
+        "word": "прадаваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "прадаю",
+                        "2": "прадаеш",
+                        "3": "прадае"
+                    },
+                    "plural": {
+                        "1": "прадаем",
+                        "2": "прадаеце",
+                        "3": "прадаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "прадаваў",
+                        "f": "прадавала",
+                        "n": "прадавала"
+                    },
+                    "plural": "прадавалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду прадаваць",
+                        "2": "будзеш прадаваць",
+                        "3": "будзе прадаваць"
+                    },
+                    "plural": {
+                        "1": "будзем прадаваць",
+                        "2": "будзеце прадаваць",
+                        "3": "будуць прадаваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "прадавай"
+                },
+                "plural": {
+                    "1": "прадаваем",
+                    "2": "прадавайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "прадаючы",
+                    "plural": "прадаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "прададзены",
+                        "f": "прададзеная",
+                        "n": "прададзенае"
+                    },
+                    "plural": "прададзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 65,
+        "word": "везці",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "везу",
+                        "2": "везеш",
+                        "3": "везе"
+                    },
+                    "plural": {
+                        "1": "везем",
+                        "2": "везеце",
+                        "3": "везуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "вёз",
+                        "f": "везла",
+                        "n": "везла"
+                    },
+                    "plural": "везлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду везці",
+                        "2": "будзеш везці",
+                        "3": "будзе везці"
+                    },
+                    "plural": {
+                        "1": "будзем везці",
+                        "2": "будзеце везці",
+                        "3": "будуць везці"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "везі"
+                },
+                "plural": {
+                    "1": "везем",
+                    "2": "везіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "возячы",
+                    "plural": "возячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "павезены",
+                        "f": "павезеная",
+                        "n": "павезенае"
+                    },
+                    "plural": "павезеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 66,
+        "word": "трымаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "трымаю",
+                        "2": "трымаеш",
+                        "3": "трымае"
+                    },
+                    "plural": {
+                        "1": "трымаем",
+                        "2": "трымаеце",
+                        "3": "трымаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "трымаў",
+                        "f": "трымала",
+                        "n": "трымала"
+                    },
+                    "plural": "трымалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду трымаць",
+                        "2": "будзеш трымаць",
+                        "3": "будзе трымаць"
+                    },
+                    "plural": {
+                        "1": "будзем трымаць",
+                        "2": "будзеце трымаць",
+                        "3": "будуць трымаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "трымай"
+                },
+                "plural": {
+                    "1": "трымаем",
+                    "2": "трымайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "трымаючы",
+                    "plural": "трымаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "трыманый",
+                        "f": "трыманая",
+                        "n": "трыманая"
+                    },
+                    "plural": "трыманыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 67,
+        "word": "губляць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "губляю",
+                        "2": "губляеш",
+                        "3": "губляе"
+                    },
+                    "plural": {
+                        "1": "губляем",
+                        "2": "губляеце",
+                        "3": "губляюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "губляў",
+                        "f": "губляла",
+                        "n": "губляла"
+                    },
+                    "plural": "гублялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду губляць",
+                        "2": "будзеш губляць",
+                        "3": "будзе губляць"
+                    },
+                    "plural": {
+                        "1": "будзем губляць",
+                        "2": "будзеце губляць",
+                        "3": "будуць губляць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "губляй"
+                },
+                "plural": {
+                    "1": "губляем",
+                    "2": "губляйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "губляючы",
+                    "plural": "губляючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "згублены",
+                        "f": "згубленая",
+                        "n": "згубленае"
+                    },
+                    "plural": "згубленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 68,
+        "word": "сустракаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "сустракаю",
+                        "2": "сустракаеш",
+                        "3": "сустракае"
+                    },
+                    "plural": {
+                        "1": "сустракаем",
+                        "2": "сустракаеце",
+                        "3": "сустракаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "сустракаў",
+                        "f": "сустракала",
+                        "n": "сустракала"
+                    },
+                    "plural": "сустракалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду сустракаць",
+                        "2": "будзеш сустракаць",
+                        "3": "будзе сустракаць"
+                    },
+                    "plural": {
+                        "1": "будзем сустракаць",
+                        "2": "будзеце сустракаць",
+                        "3": "будуць сустракаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "сустракай"
+                },
+                "plural": {
+                    "1": "сустракаем",
+                    "2": "сустракайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "сустракаючы",
+                    "plural": "сустракаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "сустраканы",
+                        "f": "сустраканая",
+                        "n": "сустраканая"
+                    },
+                    "plural": "сустраканыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 69,
+        "word": "вітаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "вітаю",
+                        "2": "вітаеш",
+                        "3": "вітае"
+                    },
+                    "plural": {
+                        "1": "вітаем",
+                        "2": "вітаеце",
+                        "3": "вітаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "вітаў",
+                        "f": "вітала",
+                        "n": "вітала"
+                    },
+                    "plural": "віталі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду вітаць",
+                        "2": "будзеш вітаць",
+                        "3": "будзе вітаць"
+                    },
+                    "plural": {
+                        "1": "будзем вітаць",
+                        "2": "будзеце вітаць",
+                        "3": "будуць вітаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "вітай"
+                },
+                "plural": {
+                    "1": "вітаем",
+                    "2": "вітайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "вітаючы",
+                    "plural": "вітаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "вітаны",
+                        "f": "вітаная",
+                        "n": "вітанае"
+                    },
+                    "plural": "вітаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 70,
+        "word": "гатаваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "гатую",
+                        "2": "гатуеш",
+                        "3": "гатуе"
+                    },
+                    "plural": {
+                        "1": "гатуем",
+                        "2": "гатуеце",
+                        "3": "гатуюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "гатаваў",
+                        "f": "гатавала",
+                        "n": "гатавала"
+                    },
+                    "plural": "гатавалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду гатаваць",
+                        "2": "будзеш гатаваць",
+                        "3": "будзе гатаваць"
+                    },
+                    "plural": {
+                        "1": "будзем гатаваць",
+                        "2": "будзеце гатаваць",
+                        "3": "будуць гатаваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "гатуй"
+                },
+                "plural": {
+                    "1": "гатуем",
+                    "2": "гатуйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "гатуючы",
+                    "plural": "гатуючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "гатаваны",
+                        "f": "гатаваная",
+                        "n": "гатаванае"
+                    },
+                    "plural": "гатаваныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 71,
+        "word": "мыць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "мыю",
+                        "2": "мыеш",
+                        "3": "мые"
+                    },
+                    "plural": {
+                        "1": "мыем",
+                        "2": "мыеце",
+                        "3": "мыюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "мыў",
+                        "f": "мыла",
+                        "n": "мыла"
+                    },
+                    "plural": "мылі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду мыць",
+                        "2": "будзеш мыць",
+                        "3": "будзе мыць"
+                    },
+                    "plural": {
+                        "1": "будзем мыць",
+                        "2": "будзеце мыць",
+                        "3": "будуць мыць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "мый"
+                },
+                "plural": {
+                    "1": "мыем",
+                    "2": "мыйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "мыючы",
+                    "plural": "мыючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "памыты",
+                        "f": "памытая",
+                        "n": "памытае"
+                    },
+                    "plural": "памытыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 72,
+        "word": "прыбіраць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "прыбіраю",
+                        "2": "прыбіраеш",
+                        "3": "прыбірае"
+                    },
+                    "plural": {
+                        "1": "прыбіраем",
+                        "2": "прыбіраеце",
+                        "3": "прыбіраюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "прыбіраў",
+                        "f": "прыбірала",
+                        "n": "прыбірала"
+                    },
+                    "plural": "прыбіралі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду прыбіраць",
+                        "2": "будзеш прыбіраць",
+                        "3": "будзе прыбіраць"
+                    },
+                    "plural": {
+                        "1": "будзем прыбіраць",
+                        "2": "будзеце прыбіраць",
+                        "3": "будуць прыбіраць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "прыбірай"
+                },
+                "plural": {
+                    "1": "прыбіраем",
+                    "2": "прыбірайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "прыбіраючы",
+                    "plural": "прыбіраючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "прыбраны",
+                        "f": "прыбраная",
+                        "n": "прыбранае"
+                    },
+                    "plural": "прыбраныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 73,
+        "word": "насіць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "ношу",
+                        "2": "носіш",
+                        "3": "носіць"
+                    },
+                    "plural": {
+                        "1": "носім",
+                        "2": "носіце",
+                        "3": "носяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "насіў",
+                        "f": "насіла",
+                        "n": "насіла"
+                    },
+                    "plural": "насілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду насіць",
+                        "2": "будзеш насіць",
+                        "3": "будзе насіць"
+                    },
+                    "plural": {
+                        "1": "будзем насіць",
+                        "2": "будзеце насіць",
+                        "3": "будуць насіць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "нось"
+                },
+                "plural": {
+                    "1": "носім",
+                    "2": "носьце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "носячы",
+                    "plural": "носячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "насенны",
+                        "f": "насеная",
+                        "n": "насеннае"
+                    },
+                    "plural": "насенныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 74,
+        "word": "адкрываць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "адкрываю",
+                        "2": "адкрываеш",
+                        "3": "адкрывае"
+                    },
+                    "plural": {
+                        "1": "адкрываем",
+                        "2": "адкрываеце",
+                        "3": "адкрываюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "адкрываў",
+                        "f": "адкрывала",
+                        "n": "адкрывала"
+                    },
+                    "plural": "адкрывалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду адкрываць",
+                        "2": "будзеш адкрываць",
+                        "3": "будзе адкрываць"
+                    },
+                    "plural": {
+                        "1": "будзем адкрываць",
+                        "2": "будзеце адкрываць",
+                        "3": "будуць адкрываць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "адкрывай"
+                },
+                "plural": {
+                    "1": "адкрываем",
+                    "2": "адкрывайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "адкрываючы",
+                    "plural": "адкрываючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "адкрыты",
+                        "f": "адкрытая",
+                        "n": "адкрытае"
+                    },
+                    "plural": "адкрытыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 75,
+        "word": "закрываць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "закрываю",
+                        "2": "закрываеш",
+                        "3": "закрывае"
+                    },
+                    "plural": {
+                        "1": "закрываем",
+                        "2": "закрываеце",
+                        "3": "закрываюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "закрываў",
+                        "f": "закрывала",
+                        "n": "закрывала"
+                    },
+                    "plural": "закрывалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду закрываць",
+                        "2": "будзеш закрываць",
+                        "3": "будзе закрываць"
+                    },
+                    "plural": {
+                        "1": "будзем закрываць",
+                        "2": "будзеце закрываць",
+                        "3": "будуць закрываць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "закрывай"
+                },
+                "plural": {
+                    "1": "закрываем",
+                    "2": "закрывайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "закрываючы",
+                    "plural": "закрываючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "закрыты",
+                        "f": "закрытая",
+                        "n": "закрытае"
+                    },
+                    "plural": "закрытыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 76,
+        "word": "ламаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "ламаю",
+                        "2": "ламаеш",
+                        "3": "ламае"
+                    },
+                    "plural": {
+                        "1": "ламаем",
+                        "2": "ламаеце",
+                        "3": "ламюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "ламаў",
+                        "f": "ламала",
+                        "n": "ламала"
+                    },
+                    "plural": "ламалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду ламаць",
+                        "2": "будзеш ламаць",
+                        "3": "будзе ламаць"
+                    },
+                    "plural": {
+                        "1": "будзем ламаць",
+                        "2": "будзеце ламаць",
+                        "3": "будуць ламаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "ламай"
+                },
+                "plural": {
+                    "1": "ламаем",
+                    "2": "ламаеце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "ламаны",
+                    "plural": "ламаныя"
+                },
+                "past": {
+                    "single": {
+                        "m": "паламаны",
+                        "f": "паламаная",
+                        "n": "паламанае"
+                    },
+                    "plural": "паламаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 77,
+        "word": "выбіраць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "выбіраю",
+                        "2": "выбіраеш",
+                        "3": "выбірае"
+                    },
+                    "plural": {
+                        "1": "выбіраем",
+                        "2": "выбіраеце",
+                        "3": "выбіраюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "выбіраў",
+                        "f": "выбірала",
+                        "n": "выбірала"
+                    },
+                    "plural": "выбіралі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду выбіраць",
+                        "2": "будзеш выбіраць",
+                        "3": "будзе выбіраць"
+                    },
+                    "plural": {
+                        "1": "будзем выбіраць",
+                        "2": "будзеце выбіраць",
+                        "3": "будуць выбіраць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "выбірай"
+                },
+                "plural": {
+                    "1": "выбіраем",
+                    "2": "выбірайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "выбраны",
+                    "plural": "выбраныя"
+                },
+                "past": {
+                    "single": {
+                        "m": "выбраны",
+                        "f": "выбраная",
+                        "n": "выбранае"
+                    },
+                    "plural": "выбраныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 78,
+        "word": "змяняць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "змяняю",
+                        "2": "змяняеш",
+                        "3": "змяняе"
+                    },
+                    "plural": {
+                        "1": "змяняем",
+                        "2": "змяняеце",
+                        "3": "змяняюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "змяняў",
+                        "f": "змяняла",
+                        "n": "змяняла"
+                    },
+                    "plural": "змянялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду змяняць",
+                        "2": "будзеш змяняць",
+                        "3": "будзе змяняць"
+                    },
+                    "plural": {
+                        "1": "будзем змяняць",
+                        "2": "будзеце змяняць",
+                        "3": "будуць змяняць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "змяняй"
+                },
+                "plural": {
+                    "1": "змяняем",
+                    "2": "змяняйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "зменены",
+                    "plural": "змененыя"
+                },
+                "past": {
+                    "single": {
+                        "m": "зменены",
+                        "f": "змененая",
+                        "n": "змененае"
+                    },
+                    "plural": "змененыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 79,
+        "word": "хаваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "хоўваю",
+                        "2": "хоўваеш",
+                        "3": "хоўвае"
+                    },
+                    "plural": {
+                        "1": "хоўваем",
+                        "2": "хоўваеце",
+                        "3": "хоўваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "хаваў",
+                        "f": "хаваўла",
+                        "n": "хаваўла"
+                    },
+                    "plural": "хавалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду хаваць",
+                        "2": "будзеш хаваць",
+                        "3": "будзе хаваць"
+                    },
+                    "plural": {
+                        "1": "будзем хаваць",
+                        "2": "будзеце хаваць",
+                        "3": "будуць хаваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "хавай"
+                },
+                "plural": {
+                    "1": "хоўваем",
+                    "2": "хавайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "схаваны",
+                    "plural": "схаваныя"
+                },
+                "past": {
+                    "single": {
+                        "m": "схаваны",
+                        "f": "схаваная",
+                        "n": "схаванае"
+                    },
+                    "plural": "схаваныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 80,
+        "word": "лячыць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "лячу",
+                        "2": "лячыш",
+                        "3": "лячыць"
+                    },
+                    "plural": {
+                        "1": "лячым",
+                        "2": "лячыце",
+                        "3": "лячаць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "лячыў",
+                        "f": "лячыла",
+                        "n": "лячыла"
+                    },
+                    "plural": "лячылі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду лячыць",
+                        "2": "будзеш лячыць",
+                        "3": "будзе лячыць"
+                    },
+                    "plural": {
+                        "1": "будзем лячыць",
+                        "2": "будзеце лячыць",
+                        "3": "будуць лячыць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "лячы"
+                },
+                "plural": {
+                    "1": "лячым",
+                    "2": "лячыце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "лячаны",
+                    "plural": "лячаныя"
+                },
+                "past": {
+                    "single": {
+                        "m": "лячаны",
+                        "f": "лячаная",
+                        "n": "лячанае"
+                    },
+                    "plural": "лячаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 81,
+        "word": "абараняць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "абароняю",
+                        "2": "абароняеш",
+                        "3": "абароняе"
+                    },
+                    "plural": {
+                        "1": "абароняем",
+                        "2": "абароняеце",
+                        "3": "абароняюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "абароняў",
+                        "f": "абароняла",
+                        "n": "абароняла"
+                    },
+                    "plural": "абаронялі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду абараняць",
+                        "2": "будзеш абараняць",
+                        "3": "будзе абараняць"
+                    },
+                    "plural": {
+                        "1": "будзем абараняць",
+                        "2": "будзеце абараняць",
+                        "3": "будуць абараняць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "абароняй"
+                },
+                "plural": {
+                    "1": "абароняем",
+                    "2": "абароняйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "абароняючы",
+                    "plural": "абароняючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "абаронены",
+                        "f": "абароненая",
+                        "n": "абароненае"
+                    },
+                    "plural": "абароненыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 82,
+        "word": "караць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "караю",
+                        "2": "караеш",
+                        "3": "карае"
+                    },
+                    "plural": {
+                        "1": "караем",
+                        "2": "караеце",
+                        "3": "караюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "караваў",
+                        "f": "караваўла",
+                        "n": "караваўла"
+                    },
+                    "plural": "караваўлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду караць",
+                        "2": "будзеш караць",
+                        "3": "будзе караць"
+                    },
+                    "plural": {
+                        "1": "будзем караць",
+                        "2": "будзеце караць",
+                        "3": "будуць караць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "карай"
+                },
+                "plural": {
+                    "1": "караем",
+                    "2": "карайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "караючы",
+                    "plural": "караючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "караны",
+                        "f": "каранная",
+                        "n": "караннае"
+                    },
+                    "plural": "караны"
+                }
+            }
+        }
+    },
+    {
+        "id": 83,
+        "word": "параўноўваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "параўноўваю",
+                        "2": "параўноўваеш",
+                        "3": "параўноўвае"
+                    },
+                    "plural": {
+                        "1": "параўноўваем",
+                        "2": "параўноўваеце",
+                        "3": "параўноўваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "параўноўваў",
+                        "f": "параўноўвала",
+                        "n": "параўноўвала"
+                    },
+                    "plural": "параўноўвалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду параўноўваць",
+                        "2": "будзеш параўноўваць",
+                        "3": "будзе параўноўваць"
+                    },
+                    "plural": {
+                        "1": "будзем параўноўваць",
+                        "2": "будзеце параўноўваць",
+                        "3": "будуць параўноўваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "параўноўвай"
+                },
+                "plural": {
+                    "1": "параўноўваем",
+                    "2": "параўноўвайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "параўноўваючы",
+                    "plural": "параўноўваючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "параўнованы",
+                        "f": "параўнаная",
+                        "n": "параўнанае"
+                    },
+                    "plural": "параўнаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 84,
+        "word": "называць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "назвываю",
+                        "2": "назвываеш",
+                        "3": "назвывае"
+                    },
+                    "plural": {
+                        "1": "назвываем",
+                        "2": "назвываеце",
+                        "3": "назвываюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "назвываў",
+                        "f": "назвывала",
+                        "n": "назвывала"
+                    },
+                    "plural": "назвывалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду называць",
+                        "2": "будзеш называць",
+                        "3": "будзе называць"
+                    },
+                    "plural": {
+                        "1": "будзем называць",
+                        "2": "будзеце называць",
+                        "3": "будуць называць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "назвывай"
+                },
+                "plural": {
+                    "1": "назвываем",
+                    "2": "назвывайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "назвываючы",
+                    "plural": "назвываючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "названы",
+                        "f": "названая",
+                        "n": "названае"
+                    },
+                    "plural": "названыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 85,
+        "word": "жаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "жу",
+                        "2": "жнеш",
+                        "3": "жне"
+                    },
+                    "plural": {
+                        "1": "жнем",
+                        "2": "жнеце",
+                        "3": "жнуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "жаў",
+                        "f": "жала",
+                        "n": "жала"
+                    },
+                    "plural": "жалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду жаць",
+                        "2": "будзеш жаць",
+                        "3": "будзе жаць"
+                    },
+                    "plural": {
+                        "1": "будзем жаць",
+                        "2": "будзеце жаць",
+                        "3": "будуць жаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "жні"
+                },
+                "plural": {
+                    "1": "жнем",
+                    "2": "жніце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "жнуючы",
+                    "plural": "жнуючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "жаты",
+                        "f": "жатая",
+                        "n": "жатае"
+                    },
+                    "plural": "жатыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 86,
+        "word": "забіваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "забіваю",
+                        "2": "забіваеш",
+                        "3": "забівае"
+                    },
+                    "plural": {
+                        "1": "забіваем",
+                        "2": "забіваеце",
+                        "3": "забіваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "забіваў",
+                        "f": "забівала",
+                        "n": "забівала"
+                    },
+                    "plural": "забівалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду забіваць",
+                        "2": "будзеш забіваць",
+                        "3": "будзе забіваць"
+                    },
+                    "plural": {
+                        "1": "будзем забіваць",
+                        "2": "будзеце забіваць",
+                        "3": "будуць забіваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "забівай"
+                },
+                "plural": {
+                    "1": "забіваем",
+                    "2": "забівайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "забіваючы",
+                    "plural": "забіваючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "забіты",
+                        "f": "забітая",
+                        "n": "забітае"
+                    },
+                    "plural": "забітыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 87,
+        "word": "завяршаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "завяршаю",
+                        "2": "завяршаеш",
+                        "3": "завяршае"
+                    },
+                    "plural": {
+                        "1": "завяршаем",
+                        "2": "завяршаеце",
+                        "3": "завяршаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "завяршаў",
+                        "f": "завяршала",
+                        "n": "завяршала"
+                    },
+                    "plural": "завяршалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду завяршаць",
+                        "2": "будзеш завяршаць",
+                        "3": "будзе завяршаць"
+                    },
+                    "plural": {
+                        "1": "будзем завяршаць",
+                        "2": "будзеце завяршаць",
+                        "3": "будуць завяршаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "завяршай"
+                },
+                "plural": {
+                    "1": "завяршаем",
+                    "2": "завяршайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "завяршаючы",
+                    "plural": "завяршаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "завершаны",
+                        "f": "завершаная",
+                        "n": "завершанае"
+                    },
+                    "plural": "завершаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 88,
+        "word": "выкарыстоўваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "выкарыстоўваю",
+                        "2": "выкарыстоўваеш",
+                        "3": "выкарыстоўвае"
+                    },
+                    "plural": {
+                        "1": "выкарыстоўваем",
+                        "2": "выкарыстоўваеце",
+                        "3": "выкарыстоўваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "выкарыстоўваў",
+                        "f": "выкарыстоўвала",
+                        "n": "выкарыстоўвала"
+                    },
+                    "plural": "выкарыстоўвалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду выкарыстоўваць",
+                        "2": "будзеш выкарыстоўваць",
+                        "3": "будзе выкарыстоўваць"
+                    },
+                    "plural": {
+                        "1": "будзем выкарыстоўваць",
+                        "2": "будзеце выкарыстоўваць",
+                        "3": "будуць выкарыстоўваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "выкарыстоўвай"
+                },
+                "plural": {
+                    "1": "выкарыстоўваем",
+                    "2": "выкарыстоўвайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "выкарыстоўваючы",
+                    "plural": "выкарыстоўваючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "выкарыстаны",
+                        "f": "выкарыстаная",
+                        "n": "выкарыстанае"
+                    },
+                    "plural": "выкарыстаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 89,
+        "word": "класці",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "кладу",
+                        "2": "кладзеш",
+                        "3": "кладзе"
+                    },
+                    "plural": {
+                        "1": "кладзём",
+                        "2": "кладзеце",
+                        "3": "кладуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "клаў",
+                        "f": "клала",
+                        "n": "клала"
+                    },
+                    "plural": "клалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду класть",
+                        "2": "будзеш класть",
+                        "3": "будзе класть"
+                    },
+                    "plural": {
+                        "1": "будзем класть",
+                        "2": "будзеце класть",
+                        "3": "будуць класть"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "кладі"
+                },
+                "plural": {
+                    "1": "кладзём",
+                    "2": "кладзіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "кладучы",
+                    "plural": "кладучыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "кладзены",
+                        "f": "кладзеная",
+                        "n": "кладзенае"
+                    },
+                    "plural": "кладзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 90,
+        "word": "пакласці",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "пакладу",
+                        "2": "пакладзеш",
+                        "3": "пакладзе"
+                    },
+                    "plural": {
+                        "1": "пакладзём",
+                        "2": "пакладзеце",
+                        "3": "пакладуць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "паклаў",
+                        "f": "паклала",
+                        "n": "паклала"
+                    },
+                    "plural": "паклалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду пакласці",
+                        "2": "будзеш пакласці",
+                        "3": "будзе пакласці"
+                    },
+                    "plural": {
+                        "1": "будзем пакласці",
+                        "2": "будзеце пакласці",
+                        "3": "будуць пакласці"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "пакладзі"
+                },
+                "plural": {
+                    "1": "пакладзём",
+                    "2": "пакладзіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "паклаўшы",
+                    "plural": "паклаўшыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "пакладзены",
+                        "f": "пакладзеная",
+                        "n": "пакладзенае"
+                    },
+                    "plural": "пакладзеныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 91,
+        "word": "наладжваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "наладжваю",
+                        "2": "наладжваеш",
+                        "3": "наладжвае"
+                    },
+                    "plural": {
+                        "1": "наладжваем",
+                        "2": "наладжваеце",
+                        "3": "наладжваюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "наладжаў",
+                        "f": "наладжвала",
+                        "n": "наладжвала"
+                    },
+                    "plural": "наладжвалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду наладжваць",
+                        "2": "будзеш наладжваць",
+                        "3": "будзе наладжваць"
+                    },
+                    "plural": {
+                        "1": "будзем наладжваць",
+                        "2": "будзеце наладжваць",
+                        "3": "будуць наладжваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "наладжвай"
+                },
+                "plural": {
+                    "1": "наладжваем",
+                    "2": "наладжвайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "наладжваючы",
+                    "plural": "наладжваючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "наладжаны",
+                        "f": "наладжаная",
+                        "n": "наладжанае"
+                    },
+                    "plural": "наладжаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 92,
+        "word": "адзначыць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "адзначу",
+                        "2": "адзначыш",
+                        "3": "адзначыць"
+                    },
+                    "plural": {
+                        "1": "адзначым",
+                        "2": "адзначыце",
+                        "3": "адзначаць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "адзначыў",
+                        "f": "адзначыла",
+                        "n": "адзначыла"
+                    },
+                    "plural": "адзначылі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду адзначаць",
+                        "2": "будзеш адзначаць",
+                        "3": "будзе адзначаць"
+                    },
+                    "plural": {
+                        "1": "будзем адзначаць",
+                        "2": "будзеце адзначаць",
+                        "3": "будуць адзначаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "адзнач"
+                },
+                "plural": {
+                    "1": "адзначым",
+                    "2": "адзначце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "адзначаючы",
+                    "plural": "адзначаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "адзначаны",
+                        "f": "адзначаная",
+                        "n": "адзначанае"
+                    },
+                    "plural": "адзначаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 93,
+        "word": "ператвараць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "ператвараю",
+                        "2": "ператвараеш",
+                        "3": "ператварае"
+                    },
+                    "plural": {
+                        "1": "ператвараем",
+                        "2": "ператвараеце",
+                        "3": "ператвараюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "ператвараў",
+                        "f": "ператварала",
+                        "n": "ператварала"
+                    },
+                    "plural": "ператваралі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду ператвараць",
+                        "2": "будзеш ператвараць",
+                        "3": "будзе ператвараць"
+                    },
+                    "plural": {
+                        "1": "будзем ператвараць",
+                        "2": "будзеце ператвараць",
+                        "3": "будуць ператвараць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "ператварай"
+                },
+                "plural": {
+                    "1": "ператвараем",
+                    "2": "ператварайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "ператвараючы",
+                    "plural": "ператвараючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "ператвораны",
+                        "f": "ператвораная",
+                        "n": "ператворанае"
+                    },
+                    "plural": "ператвораныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 94,
+        "word": "рыхтаваць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "рыхтую",
+                        "2": "рыхтуеш",
+                        "3": "рыхтуе"
+                    },
+                    "plural": {
+                        "1": "рыхтуем",
+                        "2": "рыхтуеце",
+                        "3": "рыхтуюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "рыхтаваў",
+                        "f": "рыхтавала",
+                        "n": "рыхтавала"
+                    },
+                    "plural": "рыхтавалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду рыхтаваць",
+                        "2": "будзеш рыхтаваць",
+                        "3": "будзе рыхтаваць"
+                    },
+                    "plural": {
+                        "1": "будзем рыхтаваць",
+                        "2": "будзеце рыхтаваць",
+                        "3": "будуць рыхтаваць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "рыхтуй"
+                },
+                "plural": {
+                    "1": "рыхтуем",
+                    "2": "рыхтуйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "рыхтуючы",
+                    "plural": "рыхтуючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "рыхтаваны",
+                        "f": "рыхтаваная",
+                        "n": "рыхтаванае"
+                    },
+                    "plural": "рыхтаваныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 95,
+        "word": "абудзіць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "абуджу",
+                        "2": "абудзіш",
+                        "3": "абудзіць"
+                    },
+                    "plural": {
+                        "1": "абудзім",
+                        "2": "абудзіце",
+                        "3": "абудзяць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "абудзіў",
+                        "f": "абудзіла",
+                        "n": "абудзіла"
+                    },
+                    "plural": "абудзілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду будзіць",
+                        "2": "будзеш будзіць",
+                        "3": "будзе будзіць"
+                    },
+                    "plural": {
+                        "1": "будзем будзіць",
+                        "2": "будзеце будзіць",
+                        "3": "будуць будзіць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "абудзі"
+                },
+                "plural": {
+                    "1": "абудзім",
+                    "2": "абудзіце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "абудзячы",
+                    "plural": "абудзячыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "абуджаны",
+                        "f": "абуджаная",
+                        "n": "абуджанае"
+                    },
+                    "plural": "абуджаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 96,
+        "word": "аддзяліць",
+        "aspect": "perfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "аддзялю",
+                        "2": "аддзяліш",
+                        "3": "аддзяліць"
+                    },
+                    "plural": {
+                        "1": "аддзялім",
+                        "2": "аддзяліце",
+                        "3": "аддзяляць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "аддзяліў",
+                        "f": "аддзяліла",
+                        "n": "аддзяліла"
+                    },
+                    "plural": "аддзялілі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду аддзяліць",
+                        "2": "будзеш аддзяліць",
+                        "3": "будзе аддзяліць"
+                    },
+                    "plural": {
+                        "1": "будзем аддзяліць",
+                        "2": "будзеце аддзяліць",
+                        "3": "будуць аддзяліць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "аддзялі"
+                },
+                "plural": {
+                    "1": "аддзялім",
+                    "2": "аддзяліце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "аддзяляючы",
+                    "plural": "аддзяляючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "аддзялены",
+                        "f": "аддзяленая",
+                        "n": "аддзяленае"
+                    },
+                    "plural": "аддзяленыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 97,
+        "word": "акружаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "акружаю",
+                        "2": "акружаеш",
+                        "3": "акружае"
+                    },
+                    "plural": {
+                        "1": "акружаем",
+                        "2": "акружаеце",
+                        "3": "акружаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "акружыў",
+                        "f": "акружыла",
+                        "n": "акружыла"
+                    },
+                    "plural": "акружылі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду акружаць",
+                        "2": "будзеш акружаць",
+                        "3": "будзе акружаць"
+                    },
+                    "plural": {
+                        "1": "будзем акружаць",
+                        "2": "будзеце акружаць",
+                        "3": "будуць акружаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "акружай"
+                },
+                "plural": {
+                    "1": "акружаем",
+                    "2": "акружайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "акружаючы",
+                    "plural": "акружаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "акружаны",
+                        "f": "акружаная",
+                        "n": "акружанае"
+                    },
+                    "plural": "акружаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 98,
+        "word": "даглядаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "даглядаю",
+                        "2": "даглядаеш",
+                        "3": "даглядае"
+                    },
+                    "plural": {
+                        "1": "даглядаем",
+                        "2": "даглядаеце",
+                        "3": "даглядаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "даглядаў",
+                        "f": "даглядала",
+                        "n": "даглядала"
+                    },
+                    "plural": "даглядалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду даглядаць",
+                        "2": "будзеш даглядаць",
+                        "3": "будзе даглядаць"
+                    },
+                    "plural": {
+                        "1": "будзем даглядаць",
+                        "2": "будзеце даглядаць",
+                        "3": "будуць даглядаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "даглядай"
+                },
+                "plural": {
+                    "1": "даглядаем",
+                    "2": "даглядайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "даглядаючы",
+                    "plural": "даглядаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "дагляджаны",
+                        "f": "дагляджаная",
+                        "n": "дагляджанае"
+                    },
+                    "plural": "дагляджаныя"
+                }
+            }
+        }
+    },
+    {
+        "id": 99,
+        "word": "жадаць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "жадаю",
+                        "2": "жадаеш",
+                        "3": "жадае"
+                    },
+                    "plural": {
+                        "1": "жадаем",
+                        "2": "жадаеце",
+                        "3": "жадаюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "жадаў",
+                        "f": "жадала",
+                        "n": "жадала"
+                    },
+                    "plural": "жадалі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду жадаць",
+                        "2": "будзеш жадаць",
+                        "3": "будзе жадаць"
+                    },
+                    "plural": {
+                        "1": "будзем жадаць",
+                        "2": "будзеце жадаць",
+                        "3": "будуць жадаць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "жадай"
+                },
+                "plural": {
+                    "1": "жадаем",
+                    "2": "жадайце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "жадаючы",
+                    "plural": "жадаючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "жаданы",
+                        "f": "жаданая",
+                        "n": "жаданае"
+                    },
+                    "plural": "жаданыя"
+                }
+            }
+        }
+    },
+    {
+        "id": 100,
+        "word": "грэць",
+        "aspect": "imperfective",
+        "objectCase": {
+            "affirmative": "acc",
+            "negative": "gen",
+            "interrogative": "acc"
+        },
+        "forms": {
+            "indicative": {
+                "present": {
+                    "single": {
+                        "1": "граю",
+                        "2": "граеш",
+                        "3": "грае"
+                    },
+                    "plural": {
+                        "1": "граем",
+                        "2": "граеце",
+                        "3": "граюць"
+                    }
+                },
+                "past": {
+                    "single": {
+                        "m": "грэў",
+                        "f": "грэла",
+                        "n": "грэла"
+                    },
+                    "plural": "грэлі"
+                },
+                "future": {
+                    "single": {
+                        "1": "буду грэць",
+                        "2": "будзеш грэць",
+                        "3": "будзе грэць"
+                    },
+                    "plural": {
+                        "1": "будзем грэць",
+                        "2": "будзеце грэць",
+                        "3": "будуць грэць"
+                    }
+                }
+            },
+            "imperative": {
+                "single": {
+                    "2": "грэй"
+                },
+                "plural": {
+                    "1": "граем",
+                    "2": "грэйце"
+                }
+            },
+            "passive": {
+                "present": {
+                    "single": "граючы",
+                    "plural": "граючыся"
+                },
+                "past": {
+                    "single": {
+                        "m": "грэты",
+                        "f": "грэтая",
+                        "n": "грэтае"
+                    },
+                    "plural": "грэтыя"
+                }
+            }
+        }
+    }
+]

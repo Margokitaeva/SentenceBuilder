@@ -118,6 +118,98 @@ button.isActive {
     display: none;
 }
 
+/* underline */
+/* frequency underline */
+.uPair {
+    display: inline-block;
+    padding: 0 2px 2px;
+    border-bottom: 4px solid;
+    border-radius: 2px;
+}
+
+.uRed {
+    border-bottom-color: #ef4444;
+}
+
+/* 0 */
+.uYellow {
+    border-bottom-color: #f59e0b;
+}
+
+/* 1 */
+.uGreen {
+    border-bottom-color: #22c55e;
+}
+
+/* 2+ */
+.uBlue {
+    border-bottom-color: #38bdf8;
+}
+
+/* >10 */
+
+.freqBlock {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.freqRow {
+    font-size: 14px;
+    color: #111827;
+}
+
+.freqLabel {
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.freqLegend {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #374151;
+}
+
+.freqChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 999px;
+}
+
+.freqDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+}
+
+.dotRed {
+    background: #ef4444;
+}
+
+.dotYellow {
+    background: #f59e0b;
+}
+
+.dotGreen {
+    background: #22c55e;
+}
+
+.dotBlue {
+    background: #38bdf8;
+}
+
+
+
+
+
 @media (max-width: 520px) {
     .stepCard {
         padding: 14px;

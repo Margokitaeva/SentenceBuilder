@@ -17,7 +17,6 @@ const SentencePage = () => {
 
     const scrollToRef = (ref) => {
         if (!ref?.current) return;
-        // timeout helps when the element appears after state change
         setTimeout(() => {
             ref.current?.scrollIntoView({ behavior: "smooth", block: "start" });
         }, 0);
@@ -34,22 +33,6 @@ const SentencePage = () => {
     useEffect(() => {
         if (objectDone) scrollToRef(fullStepRef);
     }, [objectDone]);
-
-    // const subjectDone = false;
-    // const verbDone = false;
-    // const objectDone = false;
-
-    // const toggleSubjectDone = () => {
-    //     subjectDone = !subjectDone;
-    // }
-
-    // const toggleVerbDone = () => {
-    //     verbDone = !verbDone;
-    // }
-
-    // const toggleObjectDone = () => {
-    //     objectDone = !objectDone;
-    // }
  
     return (
         <div className="stepStack">

@@ -16,8 +16,6 @@ const VerbPart = ({toggleDone}) => {
 
     const { currentVerbList } = useSelector(state => state.grammar);
 
-    // const verbs = useSelector(state => state.grammar.verbs);
-
     const verbOptions = currentVerbList.map(v => ({
         value: v.id,
         label: v.word,
@@ -46,20 +44,11 @@ const VerbPart = ({toggleDone}) => {
 
     const verbSelectionChange = (opt) => {
         setSelectedVerb(opt);
-        // console.log("wybrano: " + opt.value);
-        // setMood("");
-        // setVoice("");
-        // setTense("");
-        // setSentenceForm("");
     }
 
     const selectAspect = (val) => {
         setAspect(val);
         setSelectedVerb(null);
-        // setMood("");
-        // setVoice("");
-        // setTense("");
-        // setSentenceForm("");
         dispatch(fetchVerbsByAspect(val));
     }
 
@@ -87,7 +76,6 @@ const VerbPart = ({toggleDone}) => {
         if (mood === "indicative") {
             scrollTo(voiceRef);
         } else {
-            // imperative/conditional: voice+tense are auto-set, next choice is the sentence form
             scrollTo(formRef);
         }
     }, [mood]);
@@ -136,8 +124,6 @@ const VerbPart = ({toggleDone}) => {
             // future is NOT allowed in passive
             if (tense === "future") setTense("");
 
-            // if aspect = perfective, present also disappears
-            // (optional rule depending on your language logic)
         }
     }, [voice]);
 
@@ -178,9 +164,6 @@ const VerbPart = ({toggleDone}) => {
                 </div>
             </div> }
 
-            {/*  */}
-            {/* {mood !== "indicative" && setVoice("active")} */}
-
             {mood === "indicative" && voice && 
             <div ref={tenseRef}>
                 <p>Teraz wybierz czas, w którym coś się wykonuje:</p>
@@ -190,16 +173,6 @@ const VerbPart = ({toggleDone}) => {
                     {voice === "active" && <button className={tense === "future" ? "isActive" : ""} onClick={() => setTense("future")}>przyszły</button> }
                 </div>
             </div> }
-
-            {/*  */}
-            {/* {mood === "imperative" && setTense("present")}
-            {mood === "conditional" && setTense("past")} */}
-
-            {/* {tense && 
-            }
-
-            {voice &&
-            } */}
 
             {tense &&
             <div ref={formRef}>

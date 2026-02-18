@@ -7,7 +7,6 @@ const __dirname = path.dirname(__filename);
 
 
 const RESOURCES = {
-    // pronouns: "./pronouns.json",          // если переименуешь personalPronouns -> pronouns.json
     nouns: "./nouns.json",
     pronouns: "./personalPronouns.json",
     adjectives: "./adjectives.json",
@@ -28,7 +27,6 @@ async function main() {
         db[resourceName] = await readJson(fileRelPath);
     }
 
-    // db.json в корень проекта
     const outPath = path.join(__dirname, "..", "db.json");
     await writeFile(outPath, JSON.stringify(db, null, 2), "utf-8");
 

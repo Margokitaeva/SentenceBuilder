@@ -1,0 +1,2576 @@
+[
+    {
+        "verb_id": 26,
+        "noun_id": 14,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 40,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 91,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 42,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 66,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 9,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 22,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 79,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 34,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 26,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 26,
+        "noun_id": 10,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 5,
+        "noun_id": 19,
+        "score": 7,
+        "freq": 2.6981132075471694
+    },
+    {
+        "verb_id": 5,
+        "noun_id": 1,
+        "score": 38,
+        "freq": 14.646900269541778
+    },
+    {
+        "verb_id": 5,
+        "noun_id": 2,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 7,
+        "noun_id": 64,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 7,
+        "noun_id": 63,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 7,
+        "noun_id": 53,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 7,
+        "noun_id": 2,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 7,
+        "noun_id": 81,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 7,
+        "noun_id": 23,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 7,
+        "noun_id": 8,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 71,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 85,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 75,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 9,
+        "score": 12,
+        "freq": 4.625336927223719
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 42,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 72,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 65,
+        "score": 10,
+        "freq": 3.8544474393530996
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 25,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 46,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 89,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 11,
+        "score": 9,
+        "freq": 3.4690026954177897
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 14,
+        "score": 59,
+        "freq": 22.741239892183287
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 30,
+        "score": 8,
+        "freq": 3.0835579514824794
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 35,
+        "score": 7,
+        "freq": 2.6981132075471694
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 68,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 7,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 40,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 45,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 31,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 15,
+        "score": 16,
+        "freq": 6.167115902964959
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 2,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 17,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 64,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 48,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 91,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 4,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 76,
+        "score": 7,
+        "freq": 2.6981132075471694
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 77,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 27,
+        "score": 7,
+        "freq": 2.6981132075471694
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 66,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 90,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 63,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 10,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 79,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 56,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 100,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 32,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 51,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 43,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 38,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 49,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 22,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 29,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 70,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 83,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 3,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 94,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 12,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 67,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 78,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 8,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 36,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 84,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 58,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 74,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 82,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 52,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 61,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 34,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 18,
+        "score": 8,
+        "freq": 3.0835579514824794
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 95,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 69,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 1,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 44,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 98,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 80,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 87,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 54,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 86,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 47,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 62,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 28,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 1,
+        "noun_id": 88,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 11,
+        "noun_id": 8,
+        "score": 18,
+        "freq": 6.938005390835579
+    },
+    {
+        "verb_id": 11,
+        "noun_id": 22,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 11,
+        "noun_id": 53,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 39,
+        "noun_id": 67,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 39,
+        "noun_id": 45,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 39,
+        "noun_id": 18,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 39,
+        "noun_id": 78,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 39,
+        "noun_id": 82,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 39,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 61,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 12,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 96,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 17,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 51,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 58,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 53,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 45,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 9,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 4,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 30,
+        "noun_id": 27,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 9,
+        "noun_id": 8,
+        "score": 8,
+        "freq": 3.0835579514824794
+    },
+    {
+        "verb_id": 9,
+        "noun_id": 2,
+        "score": 25,
+        "freq": 9.63611859838275
+    },
+    {
+        "verb_id": 9,
+        "noun_id": 3,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 9,
+        "noun_id": 20,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 9,
+        "noun_id": 19,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 66,
+        "noun_id": 41,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 66,
+        "noun_id": 44,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 66,
+        "noun_id": 8,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 66,
+        "noun_id": 94,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 66,
+        "noun_id": 55,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 66,
+        "noun_id": 50,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 66,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 43,
+        "score": 6,
+        "freq": 2.3126684636118595
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 7,
+        "score": 11,
+        "freq": 4.2398921832884096
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 70,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 98,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 60,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 57,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 13,
+        "noun_id": 82,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 4,
+        "noun_id": 61,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 4,
+        "noun_id": 88,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 4,
+        "noun_id": 62,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 4,
+        "noun_id": 17,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 62,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 24,
+        "score": 12,
+        "freq": 4.625336927223719
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 5,
+        "score": 39,
+        "freq": 15.032345013477087
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 64,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 31,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 32,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 12,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 14,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 25,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 44,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 8,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 75,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 20,
+        "score": 6,
+        "freq": 2.3126684636118595
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 73,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 74,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 2,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 11,
+        "score": 10,
+        "freq": 3.8544474393530996
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 9,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 22,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 52,
+        "score": 8,
+        "freq": 3.0835579514824794
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 1,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 85,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 29,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 23,
+        "score": 8,
+        "freq": 3.0835579514824794
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 53,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 86,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 45,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 67,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 43,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 55,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 56,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 7,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 30,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 79,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 98,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 17,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 38,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 65,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 27,
+        "noun_id": 51,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 86,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 21,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 13,
+        "score": 14,
+        "freq": 5.396226415094339
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 58,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 29,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 2,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 91,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 50,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 23,
+        "noun_id": 27,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 14,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 7,
+        "score": 8,
+        "freq": 3.0835579514824794
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 45,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 25,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 57,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 28,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 39,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 12,
+        "noun_id": 70,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 36,
+        "noun_id": 87,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 36,
+        "noun_id": 93,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 36,
+        "noun_id": 11,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 36,
+        "noun_id": 31,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 36,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 36,
+        "noun_id": 50,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 25,
+        "noun_id": 66,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 25,
+        "noun_id": 46,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 25,
+        "noun_id": 80,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 25,
+        "noun_id": 54,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 25,
+        "noun_id": 56,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 25,
+        "noun_id": 18,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 25,
+        "noun_id": 15,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 3,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 8,
+        "score": 14,
+        "freq": 5.396226415094339
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 2,
+        "score": 11,
+        "freq": 4.2398921832884096
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 26,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 71,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 13,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 94,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 88,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 14,
+        "noun_id": 28,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 75,
+        "noun_id": 4,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 75,
+        "noun_id": 34,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 15,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 45,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 95,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 2,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 18,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 53,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 39,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 3,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 35,
+        "noun_id": 46,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 35,
+        "noun_id": 94,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 61,
+        "noun_id": 90,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 61,
+        "noun_id": 14,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 61,
+        "noun_id": 46,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 25,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 16,
+        "score": 7,
+        "freq": 2.6981132075471694
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 78,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 18,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 71,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 29,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 58,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 34,
+        "noun_id": 91,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 26,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 71,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 62,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 27,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 15,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 97,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 75,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 81,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 42,
+        "noun_id": 41,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 4,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 53,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 100,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 49,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 22,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 89,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 92,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 31,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 18,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 55,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 96,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 71,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 29,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 8,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 50,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 27,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 19,
+        "noun_id": 20,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 43,
+        "noun_id": 36,
+        "score": 6,
+        "freq": 2.3126684636118595
+    },
+    {
+        "verb_id": 43,
+        "noun_id": 29,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 43,
+        "noun_id": 13,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 22,
+        "noun_id": 8,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 90,
+        "noun_id": 20,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 90,
+        "noun_id": 50,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 90,
+        "noun_id": 37,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 90,
+        "noun_id": 8,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 16,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 16,
+        "noun_id": 90,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 16,
+        "noun_id": 79,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 16,
+        "noun_id": 82,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 16,
+        "noun_id": 78,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 67,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 11,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 43,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 30,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 94,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 23,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 58,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 25,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 8,
+        "noun_id": 9,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 47,
+        "noun_id": 25,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 47,
+        "noun_id": 14,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 48,
+        "noun_id": 49,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 48,
+        "noun_id": 37,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 48,
+        "noun_id": 69,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 48,
+        "noun_id": 46,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 48,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 74,
+        "noun_id": 69,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 74,
+        "noun_id": 23,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 92,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 45,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 8,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 75,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 73,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 35,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 68,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 100,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 14,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 53,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 86,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 12,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 9,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 80,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 83,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 29,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 38,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 91,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 10,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 6,
+        "noun_id": 25,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 6,
+        "noun_id": 51,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 6,
+        "noun_id": 39,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 6,
+        "noun_id": 85,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 6,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 6,
+        "noun_id": 18,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 6,
+        "noun_id": 78,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 57,
+        "noun_id": 26,
+        "score": 9,
+        "freq": 3.4690026954177897
+    },
+    {
+        "verb_id": 57,
+        "noun_id": 41,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 33,
+        "noun_id": 16,
+        "score": 5,
+        "freq": 1.9272237196765498
+    },
+    {
+        "verb_id": 33,
+        "noun_id": 8,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 20,
+        "noun_id": 46,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 20,
+        "noun_id": 69,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 20,
+        "noun_id": 83,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 20,
+        "noun_id": 62,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 20,
+        "noun_id": 25,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 20,
+        "noun_id": 13,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 2,
+        "noun_id": 8,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 2,
+        "noun_id": 4,
+        "score": 13,
+        "freq": 5.010781671159029
+    },
+    {
+        "verb_id": 2,
+        "noun_id": 79,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 71,
+        "noun_id": 97,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 79,
+        "noun_id": 89,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 53,
+        "noun_id": 27,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 53,
+        "noun_id": 18,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 53,
+        "noun_id": 83,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 37,
+        "noun_id": 8,
+        "score": 10,
+        "freq": 3.8544474393530996
+    },
+    {
+        "verb_id": 37,
+        "noun_id": 27,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 44,
+        "noun_id": 48,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 44,
+        "noun_id": 26,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 35,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 9,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 1,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 11,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 14,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 22,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 12,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 78,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 83,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 30,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 17,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 40,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 24,
+        "noun_id": 1,
+        "score": 20,
+        "freq": 7.708894878706199
+    },
+    {
+        "verb_id": 24,
+        "noun_id": 2,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 89,
+        "noun_id": 8,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 38,
+        "noun_id": 34,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 38,
+        "noun_id": 28,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 38,
+        "noun_id": 84,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 91,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 28,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 58,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 18,
+        "score": 4,
+        "freq": 1.5417789757412397
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 60,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 39,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 54,
+        "noun_id": 82,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 80,
+        "noun_id": 32,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 80,
+        "noun_id": 90,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 80,
+        "noun_id": 23,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 80,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 46,
+        "noun_id": 61,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 50,
+        "noun_id": 2,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 50,
+        "noun_id": 8,
+        "score": 3,
+        "freq": 1.1563342318059298
+    },
+    {
+        "verb_id": 32,
+        "noun_id": 37,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 32,
+        "noun_id": 21,
+        "score": 7,
+        "freq": 2.6981132075471694
+    },
+    {
+        "verb_id": 32,
+        "noun_id": 90,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 32,
+        "noun_id": 49,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 55,
+        "noun_id": 22,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 55,
+        "noun_id": 17,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 55,
+        "noun_id": 100,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 55,
+        "noun_id": 38,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 55,
+        "noun_id": 13,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 100,
+        "noun_id": 8,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 76,
+        "noun_id": 8,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 76,
+        "noun_id": 3,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 76,
+        "noun_id": 32,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 29,
+        "noun_id": 2,
+        "score": 8,
+        "freq": 3.0835579514824794
+    },
+    {
+        "verb_id": 29,
+        "noun_id": 8,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 29,
+        "noun_id": 12,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 29,
+        "noun_id": 13,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 29,
+        "noun_id": 23,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 86,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 86,
+        "noun_id": 23,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 92,
+        "noun_id": 30,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 67,
+        "noun_id": 9,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 67,
+        "noun_id": 77,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 59,
+        "noun_id": 29,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 51,
+        "noun_id": 18,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 98,
+        "noun_id": 56,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 98,
+        "noun_id": 91,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 58,
+        "noun_id": 32,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 58,
+        "noun_id": 76,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 58,
+        "noun_id": 27,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 58,
+        "noun_id": 25,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 97,
+        "noun_id": 56,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 99,
+        "noun_id": 9,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 99,
+        "noun_id": 38,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 65,
+        "noun_id": 79,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 69,
+        "noun_id": 14,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 77,
+        "noun_id": 12,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 77,
+        "noun_id": 14,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 77,
+        "noun_id": 51,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 45,
+        "noun_id": 68,
+        "score": 2,
+        "freq": 0.7708894878706198
+    },
+    {
+        "verb_id": 45,
+        "noun_id": 10,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 45,
+        "noun_id": 93,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 52,
+        "noun_id": 47,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 49,
+        "noun_id": 49,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 73,
+        "noun_id": 17,
+        "score": 1,
+        "freq": 0.3854447439353099
+    },
+    {
+        "verb_id": 64,
+        "noun_id": 21,
+        "score": 1,
+        "freq": 0.3854447439353099
+    }
+]
